@@ -1285,18 +1285,18 @@
     {
       "d": "2026-11-29",
       "months": "2026-11",
-      "n": 115
+      "n": 124
     }
   ],
   "entities": [
     {
       "label": "AI",
-      "n": 5158,
+      "n": 5157,
       "slug": "ai"
     },
     {
       "label": "đầu tư",
-      "n": 953,
+      "n": 954,
       "slug": "dau-tu"
     },
     {
@@ -1310,14 +1310,14 @@
       "slug": "doanh-nghiep"
     },
     {
+      "label": "dữ liệu",
+      "n": 635,
+      "slug": "du-lieu"
+    },
+    {
       "label": "công nghệ",
       "n": 634,
       "slug": "cong-nghe"
-    },
-    {
-      "label": "dữ liệu",
-      "n": 634,
-      "slug": "du-lieu"
     },
     {
       "label": "chính phủ",
@@ -1326,7 +1326,7 @@
     },
     {
       "label": "chip",
-      "n": 542,
+      "n": 543,
       "slug": "chip"
     },
     {
@@ -1361,7 +1361,7 @@
     },
     {
       "label": "xuất khẩu",
-      "n": 352,
+      "n": 353,
       "slug": "xuat-khau"
     },
     {
