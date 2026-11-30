@@ -1280,74 +1280,84 @@
     {
       "d": "2026-11-28",
       "months": "2026-11",
-      "n": 179
+      "n": 180
     },
     {
       "d": "2026-11-29",
       "months": "2026-11",
-      "n": 179
+      "n": 197
+    },
+    {
+      "d": "2026-11-30",
+      "months": "2026-11",
+      "n": 110
     }
   ],
   "entities": [
     {
       "label": "AI",
-      "n": 5157,
+      "n": 5196,
       "slug": "ai"
     },
     {
       "label": "đầu tư",
-      "n": 954,
+      "n": 956,
       "slug": "dau-tu"
     },
     {
       "label": "luật",
-      "n": 789,
+      "n": 799,
       "slug": "luat"
     },
     {
       "label": "doanh nghiệp",
-      "n": 694,
+      "n": 699,
       "slug": "doanh-nghiep"
     },
     {
-      "label": "dữ liệu",
-      "n": 635,
-      "slug": "du-lieu"
-    },
-    {
       "label": "công nghệ",
-      "n": 634,
+      "n": 637,
       "slug": "cong-nghe"
     },
     {
+      "label": "dữ liệu",
+      "n": 637,
+      "slug": "du-lieu"
+    },
+    {
       "label": "chính phủ",
-      "n": 582,
+      "n": 586,
       "slug": "chinh-phu"
     },
     {
       "label": "chip",
-      "n": 543,
+      "n": 547,
       "slug": "chip"
     },
     {
       "label": "thuế",
-      "n": 483,
+      "n": 488,
       "slug": "thue"
     },
     {
       "label": "quốc hội",
-      "n": 479,
+      "n": 482,
       "slug": "quoc-hoi"
     },
     {
       "label": "ngân hàng",
-      "n": 443,
+      "n": 444,
       "slug": "ngan-hang"
     },
     {
       "label": "đảng",
-      "n": 388,
+      "n": 392,
       "slug": "dang"
+    },
+    {
+      "label": "chính sách",
+      "n": 365,
+      "slug": "chinh-sach"
     },
     {
       "label": "lãi suất",
@@ -1355,18 +1365,13 @@
       "slug": "lai-suat"
     },
     {
-      "label": "chính sách",
-      "n": 361,
-      "slug": "chinh-sach"
-    },
-    {
       "label": "xuất khẩu",
-      "n": 353,
+      "n": 354,
       "slug": "xuat-khau"
     },
     {
       "label": "chiến tranh",
-      "n": 311,
+      "n": 313,
       "slug": "chien-tranh"
     },
     {
@@ -1376,7 +1381,7 @@
     },
     {
       "label": "trung ương",
-      "n": 290,
+      "n": 292,
       "slug": "trung-uong"
     },
     {
@@ -1386,17 +1391,17 @@
     },
     {
       "label": "năng lượng",
-      "n": 272,
+      "n": 273,
       "slug": "nang-luong"
     },
     {
       "label": "xung đột",
-      "n": 263,
+      "n": 264,
       "slug": "xung-dot"
     },
     {
       "label": "nghị quyết",
-      "n": 212,
+      "n": 213,
       "slug": "nghi-quyet"
     },
     {
@@ -1406,7 +1411,7 @@
     },
     {
       "label": "chứng khoán",
-      "n": 162,
+      "n": 165,
       "slug": "chung-khoan"
     },
     {
@@ -1421,22 +1426,22 @@
     },
     {
       "label": "nghị định",
-      "n": 142,
+      "n": 144,
       "slug": "nghi-dinh"
     },
     {
       "label": "bán dẫn",
-      "n": 132,
+      "n": 133,
       "slug": "ban-dan"
     },
     {
       "label": "thuế quan",
-      "n": 129,
+      "n": 130,
       "slug": "thue-quan"
     },
     {
       "label": "startup",
-      "n": 97,
+      "n": 98,
       "slug": "startup"
     },
     {
@@ -1446,7 +1451,7 @@
     },
     {
       "label": "cải cách",
-      "n": 80,
+      "n": 81,
       "slug": "cai-cach"
     },
     {
@@ -1466,17 +1471,17 @@
     },
     {
       "label": "xe điện",
-      "n": 45,
+      "n": 46,
       "slug": "xe-dien"
     },
     {
       "label": "thông tư",
-      "n": 42,
+      "n": 43,
       "slug": "thong-tu"
     },
     {
       "label": "khởi nghiệp",
-      "n": 39,
+      "n": 40,
       "slug": "khoi-nghiep"
     },
     {
@@ -1730,7 +1735,7 @@
       "slug": "xay-dung-dang"
     }
   ],
-  "generated_at": "2026-11-29T23:59:59+07:00",
+  "generated_at": "2026-11-30T23:59:59+07:00",
   "kdf_iterations": 250000,
   "months": [
     "2025-08",
@@ -3017,6 +3022,25 @@
   "salt": "50dXbU+UEP6nLFPfl4/GpQ==",
   "site": "Kho tin",
   "substack": [
+    "2464",
+    "2465",
+    "2457",
+    "2456",
+    "2458",
+    "2451",
+    "2467",
+    "2459",
+    "2447",
+    "2453",
+    "2448",
+    "2466",
+    "2450",
+    "2468",
+    "2446",
+    "2462",
+    "2461",
+    "2452",
+    "2454",
     "2438",
     "2436",
     "2442",
@@ -5486,6 +5510,11 @@
       "e": "2026-11-29",
       "s": "2026-11-23",
       "w": "2026-W48"
+    },
+    {
+      "e": "2026-12-06",
+      "s": "2026-11-30",
+      "w": "2026-W49"
     }
   ]
 }
