@@ -1290,13 +1290,13 @@
     {
       "d": "2026-11-30",
       "months": "2026-11",
-      "n": 122
+      "n": 130
     }
   ],
   "entities": [
     {
       "label": "AI",
-      "n": 5203,
+      "n": 5202,
       "slug": "ai"
     },
     {
@@ -1326,12 +1326,12 @@
     },
     {
       "label": "chính phủ",
-      "n": 588,
+      "n": 587,
       "slug": "chinh-phu"
     },
     {
       "label": "chip",
-      "n": 548,
+      "n": 547,
       "slug": "chip"
     },
     {
@@ -1346,7 +1346,7 @@
     },
     {
       "label": "ngân hàng",
-      "n": 444,
+      "n": 445,
       "slug": "ngan-hang"
     },
     {
@@ -1361,7 +1361,7 @@
     },
     {
       "label": "lãi suất",
-      "n": 365,
+      "n": 366,
       "slug": "lai-suat"
     },
     {
@@ -1381,7 +1381,7 @@
     },
     {
       "label": "trung ương",
-      "n": 292,
+      "n": 293,
       "slug": "trung-uong"
     },
     {
@@ -1426,12 +1426,12 @@
     },
     {
       "label": "nghị định",
-      "n": 144,
+      "n": 145,
       "slug": "nghi-dinh"
     },
     {
       "label": "bán dẫn",
-      "n": 133,
+      "n": 134,
       "slug": "ban-dan"
     },
     {
