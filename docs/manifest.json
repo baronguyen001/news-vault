@@ -1290,18 +1290,18 @@
     {
       "d": "2026-11-30",
       "months": "2026-11",
-      "n": 110
+      "n": 122
     }
   ],
   "entities": [
     {
       "label": "AI",
-      "n": 5196,
+      "n": 5203,
       "slug": "ai"
     },
     {
       "label": "đầu tư",
-      "n": 956,
+      "n": 959,
       "slug": "dau-tu"
     },
     {
@@ -1311,37 +1311,37 @@
     },
     {
       "label": "doanh nghiệp",
-      "n": 699,
+      "n": 703,
       "slug": "doanh-nghiep"
     },
     {
-      "label": "công nghệ",
-      "n": 637,
-      "slug": "cong-nghe"
-    },
-    {
       "label": "dữ liệu",
-      "n": 637,
+      "n": 640,
       "slug": "du-lieu"
     },
     {
+      "label": "công nghệ",
+      "n": 638,
+      "slug": "cong-nghe"
+    },
+    {
       "label": "chính phủ",
-      "n": 586,
+      "n": 588,
       "slug": "chinh-phu"
     },
     {
       "label": "chip",
-      "n": 547,
+      "n": 548,
       "slug": "chip"
     },
     {
       "label": "thuế",
-      "n": 488,
+      "n": 489,
       "slug": "thue"
     },
     {
       "label": "quốc hội",
-      "n": 482,
+      "n": 483,
       "slug": "quoc-hoi"
     },
     {
@@ -1356,12 +1356,12 @@
     },
     {
       "label": "chính sách",
-      "n": 365,
+      "n": 366,
       "slug": "chinh-sach"
     },
     {
       "label": "lãi suất",
-      "n": 364,
+      "n": 365,
       "slug": "lai-suat"
     },
     {
@@ -1371,7 +1371,7 @@
     },
     {
       "label": "chiến tranh",
-      "n": 313,
+      "n": 315,
       "slug": "chien-tranh"
     },
     {
@@ -1401,7 +1401,7 @@
     },
     {
       "label": "nghị quyết",
-      "n": 213,
+      "n": 214,
       "slug": "nghi-quyet"
     },
     {
@@ -1446,12 +1446,12 @@
     },
     {
       "label": "bảo hiểm",
-      "n": 84,
+      "n": 85,
       "slug": "bao-hiem"
     },
     {
       "label": "cải cách",
-      "n": 81,
+      "n": 82,
       "slug": "cai-cach"
     },
     {
@@ -3017,7 +3017,19 @@
     11125,
     11121,
     11130,
-    11123
+    11123,
+    11207,
+    11210,
+    11208,
+    11205,
+    11204,
+    11211,
+    11209,
+    11212,
+    11203,
+    11206,
+    11201,
+    11202
   ],
   "salt": "50dXbU+UEP6nLFPfl4/GpQ==",
   "site": "Kho tin",
