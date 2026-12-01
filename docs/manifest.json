@@ -1290,28 +1290,33 @@
     {
       "d": "2026-11-30",
       "months": "2026-11",
-      "n": 185
+      "n": 208
+    },
+    {
+      "d": "2026-12-01",
+      "months": "2026-12",
+      "n": 107
     }
   ],
   "entities": [
     {
       "label": "AI",
-      "n": 5202,
+      "n": 5234,
       "slug": "ai"
     },
     {
       "label": "đầu tư",
-      "n": 959,
+      "n": 967,
       "slug": "dau-tu"
     },
     {
       "label": "luật",
-      "n": 799,
+      "n": 804,
       "slug": "luat"
     },
     {
       "label": "doanh nghiệp",
-      "n": 703,
+      "n": 707,
       "slug": "doanh-nghiep"
     },
     {
@@ -1321,52 +1326,52 @@
     },
     {
       "label": "công nghệ",
-      "n": 638,
+      "n": 639,
       "slug": "cong-nghe"
     },
     {
       "label": "chính phủ",
-      "n": 587,
+      "n": 590,
       "slug": "chinh-phu"
     },
     {
       "label": "chip",
-      "n": 547,
+      "n": 549,
       "slug": "chip"
     },
     {
       "label": "thuế",
-      "n": 489,
+      "n": 491,
       "slug": "thue"
     },
     {
       "label": "quốc hội",
-      "n": 483,
+      "n": 487,
       "slug": "quoc-hoi"
     },
     {
       "label": "ngân hàng",
-      "n": 445,
+      "n": 451,
       "slug": "ngan-hang"
     },
     {
       "label": "đảng",
-      "n": 392,
+      "n": 394,
       "slug": "dang"
     },
     {
-      "label": "chính sách",
-      "n": 366,
-      "slug": "chinh-sach"
-    },
-    {
       "label": "lãi suất",
-      "n": 366,
+      "n": 369,
       "slug": "lai-suat"
     },
     {
+      "label": "chính sách",
+      "n": 367,
+      "slug": "chinh-sach"
+    },
+    {
       "label": "xuất khẩu",
-      "n": 354,
+      "n": 362,
       "slug": "xuat-khau"
     },
     {
@@ -1376,27 +1381,27 @@
     },
     {
       "label": "lạm phát",
-      "n": 294,
+      "n": 296,
       "slug": "lam-phat"
     },
     {
       "label": "trung ương",
-      "n": 293,
+      "n": 294,
       "slug": "trung-uong"
     },
     {
       "label": "trí tuệ nhân tạo",
-      "n": 280,
+      "n": 281,
       "slug": "tri-tue-nhan-tao"
     },
     {
       "label": "năng lượng",
-      "n": 273,
+      "n": 274,
       "slug": "nang-luong"
     },
     {
       "label": "xung đột",
-      "n": 264,
+      "n": 265,
       "slug": "xung-dot"
     },
     {
@@ -1406,7 +1411,7 @@
     },
     {
       "label": "trừng phạt",
-      "n": 174,
+      "n": 175,
       "slug": "trung-phat"
     },
     {
@@ -1420,14 +1425,14 @@
       "slug": "nhap-khau"
     },
     {
+      "label": "nghị định",
+      "n": 149,
+      "slug": "nghi-dinh"
+    },
+    {
       "label": "pháp lý",
       "n": 149,
       "slug": "phap-ly"
-    },
-    {
-      "label": "nghị định",
-      "n": 145,
-      "slug": "nghi-dinh"
     },
     {
       "label": "bán dẫn",
@@ -1436,7 +1441,7 @@
     },
     {
       "label": "thuế quan",
-      "n": 130,
+      "n": 131,
       "slug": "thue-quan"
     },
     {
@@ -1446,12 +1451,12 @@
     },
     {
       "label": "bảo hiểm",
-      "n": 85,
+      "n": 86,
       "slug": "bao-hiem"
     },
     {
       "label": "cải cách",
-      "n": 82,
+      "n": 84,
       "slug": "cai-cach"
     },
     {
@@ -1466,17 +1471,17 @@
     },
     {
       "label": "bộ chính trị",
-      "n": 55,
+      "n": 56,
       "slug": "bo-chinh-tri"
     },
     {
       "label": "xe điện",
-      "n": 46,
+      "n": 47,
       "slug": "xe-dien"
     },
     {
       "label": "thông tư",
-      "n": 43,
+      "n": 45,
       "slug": "thong-tu"
     },
     {
@@ -1511,7 +1516,7 @@
     },
     {
       "label": "chỉ thị",
-      "n": 15,
+      "n": 16,
       "slug": "chi-thi"
     },
     {
@@ -1735,7 +1740,7 @@
       "slug": "xay-dung-dang"
     }
   ],
-  "generated_at": "2026-11-30T23:59:59+07:00",
+  "generated_at": "2026-12-01T23:59:59+07:00",
   "kdf_iterations": 250000,
   "months": [
     "2025-08",
@@ -1750,7 +1755,8 @@
     "2026-08",
     "2026-09",
     "2026-10",
-    "2026-11"
+    "2026-11",
+    "2026-12"
   ],
   "reports": [
     784,
@@ -3034,6 +3040,28 @@
   "salt": "50dXbU+UEP6nLFPfl4/GpQ==",
   "site": "Kho tin",
   "substack": [
+    "2488",
+    "2490",
+    "2493",
+    "2473",
+    "2478",
+    "2486",
+    "2480",
+    "2485",
+    "2470",
+    "2469",
+    "2475",
+    "2484",
+    "2495",
+    "2489",
+    "2482",
+    "2476",
+    "2491",
+    "2481",
+    "2496",
+    "2471",
+    "2487",
+    "2494",
     "2464",
     "2465",
     "2457",
