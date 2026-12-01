@@ -1295,38 +1295,38 @@
     {
       "d": "2026-12-01",
       "months": "2026-12",
-      "n": 107
+      "n": 122
     }
   ],
   "entities": [
     {
       "label": "AI",
-      "n": 5234,
+      "n": 5243,
       "slug": "ai"
     },
     {
       "label": "đầu tư",
-      "n": 967,
+      "n": 968,
       "slug": "dau-tu"
     },
     {
       "label": "luật",
-      "n": 804,
+      "n": 805,
       "slug": "luat"
     },
     {
       "label": "doanh nghiệp",
-      "n": 707,
+      "n": 709,
       "slug": "doanh-nghiep"
     },
     {
       "label": "dữ liệu",
-      "n": 640,
+      "n": 642,
       "slug": "du-lieu"
     },
     {
       "label": "công nghệ",
-      "n": 639,
+      "n": 640,
       "slug": "cong-nghe"
     },
     {
@@ -1351,7 +1351,7 @@
     },
     {
       "label": "ngân hàng",
-      "n": 451,
+      "n": 452,
       "slug": "ngan-hang"
     },
     {
@@ -1376,7 +1376,7 @@
     },
     {
       "label": "chiến tranh",
-      "n": 315,
+      "n": 316,
       "slug": "chien-tranh"
     },
     {
@@ -1386,7 +1386,7 @@
     },
     {
       "label": "trung ương",
-      "n": 294,
+      "n": 296,
       "slug": "trung-uong"
     },
     {
@@ -1411,7 +1411,7 @@
     },
     {
       "label": "trừng phạt",
-      "n": 175,
+      "n": 176,
       "slug": "trung-phat"
     },
     {
@@ -1421,18 +1421,18 @@
     },
     {
       "label": "nhập khẩu",
-      "n": 151,
+      "n": 152,
       "slug": "nhap-khau"
+    },
+    {
+      "label": "pháp lý",
+      "n": 150,
+      "slug": "phap-ly"
     },
     {
       "label": "nghị định",
       "n": 149,
       "slug": "nghi-dinh"
-    },
-    {
-      "label": "pháp lý",
-      "n": 149,
-      "slug": "phap-ly"
     },
     {
       "label": "bán dẫn",
@@ -3035,7 +3035,22 @@
     11203,
     11206,
     11201,
-    11202
+    11202,
+    11296,
+    11297,
+    11300,
+    11288,
+    11293,
+    11299,
+    11290,
+    11298,
+    11289,
+    11292,
+    11301,
+    11291,
+    11302,
+    11294,
+    11295
   ],
   "salt": "50dXbU+UEP6nLFPfl4/GpQ==",
   "site": "Kho tin",
