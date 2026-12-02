@@ -2,11 +2,18 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://baronguyen001.github.io/news-vault</id>
   <title>Kho tin</title>
-  <updated>2026-12-01T23:59:59+07:00</updated>
+  <updated>2026-12-02T23:59:59+07:00</updated>
   <link href="https://baronguyen001.github.io/news-vault"/>
   <entry>
+  <id>urn:news-vault:day:2026-12-02</id>
+  <title>02/12/2026 — 101 tin</title>
+  <updated>2026-12-02T00:00:00+07:00</updated>
+  <link href="https://baronguyen001.github.io/news-vault/d/2026-12-02/"/>
+  <summary>Chính trị/Chính sách 27 · Công nghệ/AI 15 · Xung đột/Chiến tranh 10 · Kinh tế/Tài chính 8 · Pháp luật/Nghị định 4 · Chứng khoán 2 · Crypto 1 · Khác 1 · Văn hóa/Xã hội 1</summary>
+</entry>
+<entry>
   <id>urn:news-vault:day:2026-12-01</id>
-  <title>01/12/2026 — 176 tin</title>
+  <title>01/12/2026 — 206 tin</title>
   <updated>2026-12-01T00:00:00+07:00</updated>
   <link href="https://baronguyen001.github.io/news-vault/d/2026-12-01/"/>
   <summary>Kinh tế/Tài chính 25 · Chính trị/Chính sách 21 · Công nghệ/AI 15 · Xung đột/Chiến tranh 14 · Crypto 5 · Pháp luật/Nghị định 5 · Chứng khoán 3 · Khác 1 · Văn hóa/Xã hội 1</summary>
@@ -416,12 +423,5 @@
   <updated>2026-10-04T00:00:00+07:00</updated>
   <link href="https://baronguyen001.github.io/news-vault/d/2026-10-04/"/>
   <summary></summary>
-</entry>
-<entry>
-  <id>urn:news-vault:day:2026-10-03</id>
-  <title>03/10/2026 — 180 tin</title>
-  <updated>2026-10-03T00:00:00+07:00</updated>
-  <link href="https://baronguyen001.github.io/news-vault/d/2026-10-03/"/>
-  <summary>Chính trị/Chính sách 34 · Kinh tế/Tài chính 18 · Xung đột/Chiến tranh 16 · Công nghệ/AI 11 · Pháp luật/Nghị định 8 · Văn hóa/Xã hội 5 · Crypto 1</summary>
 </entry>
 </feed>

@@ -1295,33 +1295,38 @@
     {
       "d": "2026-12-01",
       "months": "2026-12",
-      "n": 176
+      "n": 206
+    },
+    {
+      "d": "2026-12-02",
+      "months": "2026-12",
+      "n": 101
     }
   ],
   "entities": [
     {
       "label": "AI",
-      "n": 5243,
+      "n": 5283,
       "slug": "ai"
     },
     {
       "label": "đầu tư",
-      "n": 968,
+      "n": 975,
       "slug": "dau-tu"
     },
     {
       "label": "luật",
-      "n": 806,
+      "n": 812,
       "slug": "luat"
     },
     {
       "label": "doanh nghiệp",
-      "n": 709,
+      "n": 712,
       "slug": "doanh-nghiep"
     },
     {
       "label": "dữ liệu",
-      "n": 643,
+      "n": 646,
       "slug": "du-lieu"
     },
     {
@@ -1331,32 +1336,32 @@
     },
     {
       "label": "chính phủ",
-      "n": 590,
+      "n": 597,
       "slug": "chinh-phu"
     },
     {
       "label": "chip",
-      "n": 549,
+      "n": 556,
       "slug": "chip"
     },
     {
-      "label": "thuế",
-      "n": 491,
-      "slug": "thue"
-    },
-    {
       "label": "quốc hội",
-      "n": 487,
+      "n": 494,
       "slug": "quoc-hoi"
     },
     {
+      "label": "thuế",
+      "n": 492,
+      "slug": "thue"
+    },
+    {
       "label": "ngân hàng",
-      "n": 452,
+      "n": 455,
       "slug": "ngan-hang"
     },
     {
       "label": "đảng",
-      "n": 394,
+      "n": 398,
       "slug": "dang"
     },
     {
@@ -1371,13 +1376,18 @@
     },
     {
       "label": "xuất khẩu",
-      "n": 362,
+      "n": 364,
       "slug": "xuat-khau"
     },
     {
       "label": "chiến tranh",
-      "n": 316,
+      "n": 319,
       "slug": "chien-tranh"
+    },
+    {
+      "label": "trung ương",
+      "n": 298,
+      "slug": "trung-uong"
     },
     {
       "label": "lạm phát",
@@ -1385,23 +1395,18 @@
       "slug": "lam-phat"
     },
     {
-      "label": "trung ương",
-      "n": 296,
-      "slug": "trung-uong"
-    },
-    {
       "label": "trí tuệ nhân tạo",
-      "n": 280,
+      "n": 282,
       "slug": "tri-tue-nhan-tao"
     },
     {
       "label": "năng lượng",
-      "n": 274,
+      "n": 276,
       "slug": "nang-luong"
     },
     {
       "label": "xung đột",
-      "n": 265,
+      "n": 266,
       "slug": "xung-dot"
     },
     {
@@ -1426,12 +1431,12 @@
     },
     {
       "label": "pháp lý",
-      "n": 150,
+      "n": 151,
       "slug": "phap-ly"
     },
     {
       "label": "nghị định",
-      "n": 149,
+      "n": 150,
       "slug": "nghi-dinh"
     },
     {
@@ -1451,12 +1456,12 @@
     },
     {
       "label": "bảo hiểm",
-      "n": 86,
+      "n": 87,
       "slug": "bao-hiem"
     },
     {
       "label": "cải cách",
-      "n": 84,
+      "n": 85,
       "slug": "cai-cach"
     },
     {
@@ -1740,7 +1745,7 @@
       "slug": "xay-dung-dang"
     }
   ],
-  "generated_at": "2026-12-01T23:59:59+07:00",
+  "generated_at": "2026-12-02T23:59:59+07:00",
   "kdf_iterations": 250000,
   "months": [
     "2025-08",
@@ -3055,6 +3060,30 @@
   "salt": "50dXbU+UEP6nLFPfl4/GpQ==",
   "site": "Kho tin",
   "substack": [
+    "2513",
+    "2507",
+    "2504",
+    "2520",
+    "2500",
+    "2511",
+    "2515",
+    "2503",
+    "2498",
+    "2499",
+    "2497",
+    "2502",
+    "2519",
+    "2518",
+    "2512",
+    "2506",
+    "2510",
+    "2509",
+    "2505",
+    "2508",
+    "2517",
+    "2516",
+    "2514",
+    "2501",
     "2488",
     "2490",
     "2493",
