@@ -1300,13 +1300,13 @@
     {
       "d": "2026-12-02",
       "months": "2026-12",
-      "n": 101
+      "n": 115
     }
   ],
   "entities": [
     {
       "label": "AI",
-      "n": 5283,
+      "n": 5293,
       "slug": "ai"
     },
     {
@@ -1316,27 +1316,27 @@
     },
     {
       "label": "luật",
-      "n": 812,
+      "n": 813,
       "slug": "luat"
     },
     {
       "label": "doanh nghiệp",
-      "n": 712,
+      "n": 713,
       "slug": "doanh-nghiep"
     },
     {
       "label": "dữ liệu",
-      "n": 646,
+      "n": 648,
       "slug": "du-lieu"
     },
     {
       "label": "công nghệ",
-      "n": 640,
+      "n": 642,
       "slug": "cong-nghe"
     },
     {
       "label": "chính phủ",
-      "n": 597,
+      "n": 598,
       "slug": "chinh-phu"
     },
     {
@@ -1351,12 +1351,12 @@
     },
     {
       "label": "thuế",
-      "n": 492,
+      "n": 493,
       "slug": "thue"
     },
     {
       "label": "ngân hàng",
-      "n": 455,
+      "n": 456,
       "slug": "ngan-hang"
     },
     {
@@ -1365,18 +1365,18 @@
       "slug": "dang"
     },
     {
+      "label": "chính sách",
+      "n": 369,
+      "slug": "chinh-sach"
+    },
+    {
       "label": "lãi suất",
       "n": 369,
       "slug": "lai-suat"
     },
     {
-      "label": "chính sách",
-      "n": 367,
-      "slug": "chinh-sach"
-    },
-    {
       "label": "xuất khẩu",
-      "n": 364,
+      "n": 365,
       "slug": "xuat-khau"
     },
     {
@@ -1441,7 +1441,7 @@
     },
     {
       "label": "bán dẫn",
-      "n": 134,
+      "n": 135,
       "slug": "ban-dan"
     },
     {
@@ -3055,7 +3055,21 @@
     11291,
     11302,
     11294,
-    11295
+    11295,
+    11386,
+    11377,
+    11379,
+    11373,
+    11378,
+    11374,
+    11382,
+    11376,
+    11380,
+    11383,
+    11375,
+    11384,
+    11381,
+    11385
   ],
   "salt": "50dXbU+UEP6nLFPfl4/GpQ==",
   "site": "Kho tin",
