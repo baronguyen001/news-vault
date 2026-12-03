@@ -1305,38 +1305,38 @@
     {
       "d": "2026-12-03",
       "months": "2026-12",
-      "n": 112
+      "n": 125
     }
   ],
   "entities": [
     {
       "label": "AI",
-      "n": 5328,
+      "n": 5336,
       "slug": "ai"
     },
     {
       "label": "đầu tư",
-      "n": 976,
+      "n": 978,
       "slug": "dau-tu"
     },
     {
       "label": "luật",
-      "n": 818,
+      "n": 819,
       "slug": "luat"
     },
     {
       "label": "doanh nghiệp",
-      "n": 714,
+      "n": 716,
       "slug": "doanh-nghiep"
     },
     {
       "label": "dữ liệu",
-      "n": 654,
+      "n": 656,
       "slug": "du-lieu"
     },
     {
       "label": "công nghệ",
-      "n": 643,
+      "n": 644,
       "slug": "cong-nghe"
     },
     {
@@ -1346,7 +1346,7 @@
     },
     {
       "label": "chip",
-      "n": 562,
+      "n": 563,
       "slug": "chip"
     },
     {
@@ -1370,23 +1370,23 @@
       "slug": "dang"
     },
     {
+      "label": "lãi suất",
+      "n": 374,
+      "slug": "lai-suat"
+    },
+    {
       "label": "chính sách",
       "n": 372,
       "slug": "chinh-sach"
     },
     {
-      "label": "lãi suất",
-      "n": 372,
-      "slug": "lai-suat"
-    },
-    {
       "label": "xuất khẩu",
-      "n": 370,
+      "n": 371,
       "slug": "xuat-khau"
     },
     {
       "label": "chiến tranh",
-      "n": 321,
+      "n": 322,
       "slug": "chien-tranh"
     },
     {
@@ -1431,7 +1431,7 @@
     },
     {
       "label": "nhập khẩu",
-      "n": 155,
+      "n": 156,
       "slug": "nhap-khau"
     },
     {
@@ -1441,7 +1441,7 @@
     },
     {
       "label": "pháp lý",
-      "n": 151,
+      "n": 152,
       "slug": "phap-ly"
     },
     {
@@ -3074,7 +3074,20 @@
     11375,
     11384,
     11385,
-    11381
+    11381,
+    11467,
+    11472,
+    11474,
+    11473,
+    11466,
+    11468,
+    11464,
+    11469,
+    11475,
+    11465,
+    11476,
+    11471,
+    11470
   ],
   "salt": "50dXbU+UEP6nLFPfl4/GpQ==",
   "site": "Kho tin",
