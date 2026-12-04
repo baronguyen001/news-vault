@@ -1305,89 +1305,99 @@
     {
       "d": "2026-12-03",
       "months": "2026-12",
-      "n": 187
+      "n": 214
+    },
+    {
+      "d": "2026-12-04",
+      "months": "2026-12",
+      "n": 109
     }
   ],
   "entities": [
     {
       "label": "AI",
-      "n": 5339,
+      "n": 5373,
       "slug": "ai"
     },
     {
       "label": "đầu tư",
-      "n": 978,
+      "n": 986,
       "slug": "dau-tu"
     },
     {
       "label": "luật",
-      "n": 820,
+      "n": 827,
       "slug": "luat"
     },
     {
       "label": "doanh nghiệp",
-      "n": 716,
+      "n": 719,
       "slug": "doanh-nghiep"
     },
     {
       "label": "dữ liệu",
-      "n": 656,
+      "n": 659,
       "slug": "du-lieu"
     },
     {
       "label": "công nghệ",
-      "n": 644,
+      "n": 646,
       "slug": "cong-nghe"
     },
     {
       "label": "chính phủ",
-      "n": 604,
+      "n": 609,
       "slug": "chinh-phu"
     },
     {
       "label": "chip",
-      "n": 563,
+      "n": 567,
       "slug": "chip"
     },
     {
       "label": "thuế",
-      "n": 499,
+      "n": 504,
       "slug": "thue"
     },
     {
       "label": "quốc hội",
-      "n": 495,
+      "n": 499,
       "slug": "quoc-hoi"
     },
     {
       "label": "ngân hàng",
-      "n": 455,
+      "n": 456,
       "slug": "ngan-hang"
     },
     {
       "label": "đảng",
-      "n": 402,
+      "n": 405,
       "slug": "dang"
     },
     {
       "label": "lãi suất",
-      "n": 374,
+      "n": 375,
       "slug": "lai-suat"
     },
     {
       "label": "chính sách",
-      "n": 372,
+      "n": 374,
       "slug": "chinh-sach"
     },
     {
       "label": "xuất khẩu",
-      "n": 372,
+      "n": 374,
       "slug": "xuat-khau"
     },
     {
       "label": "chiến tranh",
-      "n": 322,
+      "n": 324,
       "slug": "chien-tranh"
+    },
+    {
+      "label": "lạm phát",
+      "n": 298,
+      "slug": "lam-phat"
     },
     {
       "label": "trung ương",
@@ -1395,19 +1405,14 @@
       "slug": "trung-uong"
     },
     {
-      "label": "lạm phát",
-      "n": 297,
-      "slug": "lam-phat"
+      "label": "năng lượng",
+      "n": 283,
+      "slug": "nang-luong"
     },
     {
       "label": "trí tuệ nhân tạo",
       "n": 283,
       "slug": "tri-tue-nhan-tao"
-    },
-    {
-      "label": "năng lượng",
-      "n": 280,
-      "slug": "nang-luong"
     },
     {
       "label": "xung đột",
@@ -1416,22 +1421,22 @@
     },
     {
       "label": "nghị quyết",
-      "n": 214,
+      "n": 217,
       "slug": "nghi-quyet"
     },
     {
       "label": "trừng phạt",
-      "n": 179,
+      "n": 180,
       "slug": "trung-phat"
     },
     {
       "label": "chứng khoán",
-      "n": 165,
+      "n": 168,
       "slug": "chung-khoan"
     },
     {
       "label": "nhập khẩu",
-      "n": 156,
+      "n": 159,
       "slug": "nhap-khau"
     },
     {
@@ -1441,17 +1446,17 @@
     },
     {
       "label": "pháp lý",
-      "n": 152,
+      "n": 153,
       "slug": "phap-ly"
     },
     {
       "label": "bán dẫn",
-      "n": 138,
+      "n": 140,
       "slug": "ban-dan"
     },
     {
       "label": "thuế quan",
-      "n": 131,
+      "n": 132,
       "slug": "thue-quan"
     },
     {
@@ -1466,7 +1471,7 @@
     },
     {
       "label": "cải cách",
-      "n": 85,
+      "n": 86,
       "slug": "cai-cach"
     },
     {
@@ -1485,14 +1490,14 @@
       "slug": "bo-chinh-tri"
     },
     {
+      "label": "thông tư",
+      "n": 47,
+      "slug": "thong-tu"
+    },
+    {
       "label": "xe điện",
       "n": 47,
       "slug": "xe-dien"
-    },
-    {
-      "label": "thông tư",
-      "n": 45,
-      "slug": "thong-tu"
     },
     {
       "label": "khởi nghiệp",
@@ -1750,7 +1755,7 @@
       "slug": "xay-dung-dang"
     }
   ],
-  "generated_at": "2026-12-03T23:59:59+07:00",
+  "generated_at": "2026-12-04T23:59:59+07:00",
   "kdf_iterations": 250000,
   "months": [
     "2025-08",
@@ -3092,6 +3097,34 @@
   "salt": "50dXbU+UEP6nLFPfl4/GpQ==",
   "site": "Kho tin",
   "substack": [
+    "2563",
+    "2567",
+    "2565",
+    "2570",
+    "2560",
+    "2559",
+    "2552",
+    "2562",
+    "2557",
+    "2572",
+    "2558",
+    "2550",
+    "2548",
+    "2555",
+    "2566",
+    "2573",
+    "2574",
+    "2569",
+    "2549",
+    "2556",
+    "2576",
+    "2568",
+    "2571",
+    "2561",
+    "2564",
+    "2575",
+    "2554",
+    "2553",
     "2536",
     "2524",
     "2531",
