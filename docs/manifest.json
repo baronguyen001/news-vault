@@ -1310,48 +1310,48 @@
     {
       "d": "2026-12-04",
       "months": "2026-12",
-      "n": 109
+      "n": 126
     }
   ],
   "entities": [
     {
       "label": "AI",
-      "n": 5373,
+      "n": 5383,
       "slug": "ai"
     },
     {
       "label": "đầu tư",
-      "n": 986,
+      "n": 987,
       "slug": "dau-tu"
     },
     {
       "label": "luật",
-      "n": 827,
+      "n": 829,
       "slug": "luat"
     },
     {
       "label": "doanh nghiệp",
-      "n": 719,
+      "n": 720,
       "slug": "doanh-nghiep"
     },
     {
       "label": "dữ liệu",
-      "n": 659,
+      "n": 661,
       "slug": "du-lieu"
     },
     {
       "label": "công nghệ",
-      "n": 646,
+      "n": 647,
       "slug": "cong-nghe"
     },
     {
       "label": "chính phủ",
-      "n": 609,
+      "n": 611,
       "slug": "chinh-phu"
     },
     {
       "label": "chip",
-      "n": 567,
+      "n": 570,
       "slug": "chip"
     },
     {
@@ -1361,32 +1361,32 @@
     },
     {
       "label": "quốc hội",
-      "n": 499,
+      "n": 500,
       "slug": "quoc-hoi"
     },
     {
       "label": "ngân hàng",
-      "n": 456,
+      "n": 457,
       "slug": "ngan-hang"
     },
     {
       "label": "đảng",
-      "n": 405,
+      "n": 406,
       "slug": "dang"
     },
     {
-      "label": "lãi suất",
-      "n": 375,
-      "slug": "lai-suat"
-    },
-    {
       "label": "chính sách",
-      "n": 374,
+      "n": 376,
       "slug": "chinh-sach"
     },
     {
+      "label": "lãi suất",
+      "n": 376,
+      "slug": "lai-suat"
+    },
+    {
       "label": "xuất khẩu",
-      "n": 374,
+      "n": 375,
       "slug": "xuat-khau"
     },
     {
@@ -1396,7 +1396,7 @@
     },
     {
       "label": "lạm phát",
-      "n": 298,
+      "n": 299,
       "slug": "lam-phat"
     },
     {
@@ -1440,14 +1440,14 @@
       "slug": "nhap-khau"
     },
     {
+      "label": "pháp lý",
+      "n": 155,
+      "slug": "phap-ly"
+    },
+    {
       "label": "nghị định",
       "n": 154,
       "slug": "nghi-dinh"
-    },
-    {
-      "label": "pháp lý",
-      "n": 153,
-      "slug": "phap-ly"
     },
     {
       "label": "bán dẫn",
@@ -1521,12 +1521,12 @@
     },
     {
       "label": "chuyển đổi số",
-      "n": 21,
+      "n": 22,
       "slug": "chuyen-doi-so"
     },
     {
       "label": "điện toán đám mây",
-      "n": 20,
+      "n": 22,
       "slug": "dien-toan-dam-may"
     },
     {
@@ -3092,7 +3092,24 @@
     11465,
     11476,
     11471,
-    11470
+    11470,
+    11554,
+    11549,
+    11556,
+    11552,
+    11564,
+    11561,
+    11550,
+    11562,
+    11565,
+    11563,
+    11557,
+    11551,
+    11558,
+    11559,
+    11553,
+    11555,
+    11560
   ],
   "salt": "50dXbU+UEP6nLFPfl4/GpQ==",
   "site": "Kho tin",
