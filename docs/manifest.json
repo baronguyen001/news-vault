@@ -1315,43 +1315,43 @@
     {
       "d": "2026-12-05",
       "months": "2026-12",
-      "n": 100
+      "n": 119
     }
   ],
   "entities": [
     {
       "label": "AI",
-      "n": 5415,
+      "n": 5428,
       "slug": "ai"
     },
     {
       "label": "đầu tư",
-      "n": 995,
+      "n": 999,
       "slug": "dau-tu"
     },
     {
       "label": "luật",
-      "n": 833,
+      "n": 834,
       "slug": "luat"
     },
     {
       "label": "doanh nghiệp",
-      "n": 722,
+      "n": 725,
       "slug": "doanh-nghiep"
     },
     {
       "label": "dữ liệu",
-      "n": 662,
+      "n": 664,
       "slug": "du-lieu"
     },
     {
       "label": "công nghệ",
-      "n": 648,
+      "n": 649,
       "slug": "cong-nghe"
     },
     {
       "label": "chính phủ",
-      "n": 613,
+      "n": 615,
       "slug": "chinh-phu"
     },
     {
@@ -1361,7 +1361,7 @@
     },
     {
       "label": "thuế",
-      "n": 509,
+      "n": 511,
       "slug": "thue"
     },
     {
@@ -1376,18 +1376,18 @@
     },
     {
       "label": "đảng",
-      "n": 410,
+      "n": 411,
       "slug": "dang"
+    },
+    {
+      "label": "chính sách",
+      "n": 379,
+      "slug": "chinh-sach"
     },
     {
       "label": "xuất khẩu",
       "n": 378,
       "slug": "xuat-khau"
-    },
-    {
-      "label": "chính sách",
-      "n": 377,
-      "slug": "chinh-sach"
     },
     {
       "label": "lãi suất",
@@ -1431,7 +1431,7 @@
     },
     {
       "label": "trừng phạt",
-      "n": 181,
+      "n": 182,
       "slug": "trung-phat"
     },
     {
@@ -1456,7 +1456,7 @@
     },
     {
       "label": "bán dẫn",
-      "n": 142,
+      "n": 144,
       "slug": "ban-dan"
     },
     {
@@ -1471,7 +1471,7 @@
     },
     {
       "label": "bảo hiểm",
-      "n": 88,
+      "n": 89,
       "slug": "bao-hiem"
     },
     {
@@ -3114,7 +3114,26 @@
     11553,
     11555,
     11560,
-    11549
+    11549,
+    11641,
+    11642,
+    11637,
+    11648,
+    11645,
+    11655,
+    11651,
+    11652,
+    11646,
+    11653,
+    11643,
+    11639,
+    11654,
+    11650,
+    11638,
+    11644,
+    11649,
+    11640,
+    11647
   ],
   "salt": "50dXbU+UEP6nLFPfl4/GpQ==",
   "site": "Kho tin",
