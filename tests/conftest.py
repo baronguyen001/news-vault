@@ -18,6 +18,8 @@ _AI_HUB_VARS = (
     "OLLAMA_API_KEY",
     "OLLAMA_BASE_URL",
     "NEWSVAULT_CODEX_FALLBACK",
+    "NEWSVAULT_AGY_FALLBACK",
+    "NEWSVAULT_HAIKU_FALLBACK",
 )
 
 
@@ -42,6 +44,8 @@ def _no_ai_hub() -> Iterator[None]:
     saved = {name: os.environ.pop(name, None) for name in _AI_HUB_VARS}
     # The Codex CLI last-resort tier must never spawn a real process during tests.
     os.environ["NEWSVAULT_CODEX_FALLBACK"] = "0"
+    os.environ["NEWSVAULT_AGY_FALLBACK"] = "0"
+    os.environ["NEWSVAULT_HAIKU_FALLBACK"] = "0"
     try:
         yield
     finally:

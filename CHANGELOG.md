@@ -4,6 +4,11 @@ All notable changes to this project are documented here.
 The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and this project adheres to
 [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [Unreleased]
+
+### Added
+- LLM fallback chain extended: AI Hub -> Ollama -> Codex -> agy (Antigravity, sandboxed) -> Claude Haiku. Env switches `NEWSVAULT_AGY_FALLBACK`, `NEWSVAULT_HAIKU_FALLBACK` (default on); each tier disables itself for the process on quota exhaustion.
+
 ## [0.11.3] - 2026-08-11
 
 ### Fixed

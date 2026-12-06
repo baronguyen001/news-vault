@@ -27,7 +27,7 @@ from typing import Any
 
 import requests
 
-from newsvault import codex_fallback
+from newsvault import cli_fallback, codex_fallback
 from newsvault.hub_slots import (
     hub_slot,
     is_concurrency_429,
@@ -168,7 +168,8 @@ def _hub_configured() -> bool:
 
 def is_available() -> bool:
     """True when at least one route works: the hub, or the direct Ollama safety net."""
-    return _hub_configured() or bool(ollama_api_key()) or codex_fallback.is_usable()
+    return (_hub_configured() or bool(ollama_api_key()) or codex_fallback.is_usable()
+            or cli_fallback.agy_usable() or cli_fallback.haiku_usable())
 
 
 def _scrub(text: str) -> str:
@@ -209,32 +210,51 @@ def chat_json(
                 return _ollama_chat_json(prompt, max_tokens, temperature, model, timeout)
             except RuntimeError as exc:
                 error = f"{error}; Ollama direct: {_scrub(str(exc))[:200]}"
-        if not (codex_fallback.enabled() and not codex_fallback.is_disabled()):
-            raise RuntimeError(error) from None
-        return _codex_chat_json(prompt, error, timeout)
+        return _cli_chain_json(prompt, error, timeout)
 
 
 _codex_rescue_logged = False
 
 
-def _codex_chat_json(prompt: str, prior_error: str, timeout: int | None) -> dict[str, Any]:
-    """Last resort: the local Codex CLI. Same prompt, JSON parsed from its text output."""
+def _cli_tiers():
+    """Local CLI fallbacks tried in order after the hub and Ollama: Codex, agy, Haiku."""
+    tiers = []
+    if codex_fallback.enabled() and not codex_fallback.is_disabled():
+        tiers.append(("Codex CLI", codex_fallback.codex_fallback,
+                      lambda: codex_fallback.disabled_reason()))
+    if cli_fallback.agy_enabled():
+        tiers.append(("agy", cli_fallback.agy_fallback, lambda: cli_fallback.disabled_reason("agy")))
+    if cli_fallback.haiku_enabled():
+        tiers.append(("Haiku", cli_fallback.haiku_fallback,
+                      lambda: cli_fallback.disabled_reason("haiku")))
+    return tiers
+
+
+def _cli_chain_json(prompt: str, prior_error: str, timeout: int | None) -> dict[str, Any]:
+    """Try each local CLI tier in turn; same prompt, JSON parsed from its text output."""
     global _codex_rescue_logged
-    logger.warning("AI Hub/Ollama failed (%s); trying Codex CLI", prior_error[:200])
+    tiers = _cli_tiers()
+    if not tiers:
+        raise RuntimeError(prior_error)
     full = "Chỉ trả đúng một JSON object, không markdown.\n\n" + prompt
-    text = codex_fallback.codex_fallback(full, timeout=max(timeout or 0, 300))
-    if not text:
-        reason = codex_fallback.disabled_reason() or "no output (see log)"
-        raise RuntimeError(f"{prior_error}; Codex CLI: {reason[:200]}")
-    cleaned = re.sub(r"^\s*```(?:json)?\s*|\s*```\s*$", "", text.strip(), flags=re.IGNORECASE)
-    try:
-        parsed = _parse_object(cleaned)
-    except (RuntimeError, ValueError) as exc:
-        raise RuntimeError(f"{prior_error}; Codex CLI: unparsable output ({exc})") from None
-    if not _codex_rescue_logged:
-        _codex_rescue_logged = True
-        logger.warning("Codex CLI rescued an LLM call (hub and Ollama unavailable)")
-    return parsed
+    error = prior_error
+    for name, run, reason in tiers:
+        logger.warning("%s; trying %s", error[:200], name)
+        text = run(full, timeout=max(timeout or 0, 300))
+        if not text:
+            error = f"{error}; {name}: {(reason() or 'no output (see log)')[:200]}"
+            continue
+        cleaned = re.sub(r"^\s*```(?:json)?\s*|\s*```\s*$", "", text.strip(), flags=re.IGNORECASE)
+        try:
+            parsed = _parse_object(cleaned)
+        except (RuntimeError, ValueError) as exc:
+            error = f"{error}; {name}: unparsable output ({exc})"
+            continue
+        if not _codex_rescue_logged:
+            _codex_rescue_logged = True
+            logger.warning("%s rescued an LLM call (hub and Ollama unavailable)", name)
+        return parsed
+    raise RuntimeError(error)
 
 
 def _ollama_chat_json(prompt: str, max_tokens: int, temperature: float,

@@ -82,3 +82,27 @@ def test_is_available_reflects_codex(monkeypatch):
     assert ai_hub.is_available()
     monkeypatch.setenv("NEWSVAULT_CODEX_FALLBACK", "0")
     assert not ai_hub.is_available()
+
+
+def test_chain_agy_then_haiku(monkeypatch):
+    from newsvault import cli_fallback
+    monkeypatch.setenv("NEWSVAULT_AGY_FALLBACK", "1")
+    monkeypatch.setenv("NEWSVAULT_HAIKU_FALLBACK", "1")
+    monkeypatch.setattr(codex_fallback, "codex_fallback", lambda p, timeout=300: None)
+    monkeypatch.setattr(cli_fallback, "agy_fallback", lambda p, timeout=300: None)
+    monkeypatch.setattr(cli_fallback, "haiku_fallback", lambda p, timeout=300: '{"ok": 3}')
+    assert ai_hub.chat_json("x", max_tokens=100) == {"ok": 3}
+
+
+def test_chain_agy_rescues_before_haiku(monkeypatch):
+    from newsvault import cli_fallback
+    monkeypatch.setenv("NEWSVAULT_AGY_FALLBACK", "1")
+    monkeypatch.setenv("NEWSVAULT_HAIKU_FALLBACK", "1")
+    monkeypatch.setattr(codex_fallback, "codex_fallback", lambda p, timeout=300: None)
+    monkeypatch.setattr(cli_fallback, "agy_fallback", lambda p, timeout=300: '{"ok": 4}')
+
+    def boom(*a, **k):
+        raise AssertionError("haiku must not run")
+
+    monkeypatch.setattr(cli_fallback, "haiku_fallback", boom)
+    assert ai_hub.chat_json("x", max_tokens=100) == {"ok": 4}
