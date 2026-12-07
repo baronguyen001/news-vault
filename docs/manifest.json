@@ -1325,18 +1325,18 @@
     {
       "d": "2026-12-07",
       "months": "2026-12",
-      "n": 94
+      "n": 108
     }
   ],
   "entities": [
     {
       "label": "AI",
-      "n": 5497,
+      "n": 5506,
       "slug": "ai"
     },
     {
       "label": "đầu tư",
-      "n": 1009,
+      "n": 1012,
       "slug": "dau-tu"
     },
     {
@@ -1346,22 +1346,22 @@
     },
     {
       "label": "doanh nghiệp",
-      "n": 734,
+      "n": 736,
       "slug": "doanh-nghiep"
     },
     {
       "label": "dữ liệu",
-      "n": 672,
+      "n": 673,
       "slug": "du-lieu"
     },
     {
       "label": "công nghệ",
-      "n": 654,
+      "n": 656,
       "slug": "cong-nghe"
     },
     {
       "label": "chính phủ",
-      "n": 620,
+      "n": 623,
       "slug": "chinh-phu"
     },
     {
@@ -1371,12 +1371,12 @@
     },
     {
       "label": "thuế",
-      "n": 516,
+      "n": 518,
       "slug": "thue"
     },
     {
       "label": "quốc hội",
-      "n": 509,
+      "n": 510,
       "slug": "quoc-hoi"
     },
     {
@@ -1391,7 +1391,7 @@
     },
     {
       "label": "chính sách",
-      "n": 381,
+      "n": 382,
       "slug": "chinh-sach"
     },
     {
@@ -1406,7 +1406,7 @@
     },
     {
       "label": "chiến tranh",
-      "n": 328,
+      "n": 330,
       "slug": "chien-tranh"
     },
     {
@@ -1431,7 +1431,7 @@
     },
     {
       "label": "xung đột",
-      "n": 270,
+      "n": 271,
       "slug": "xung-dot"
     },
     {
@@ -1466,7 +1466,7 @@
     },
     {
       "label": "bán dẫn",
-      "n": 145,
+      "n": 146,
       "slug": "ban-dan"
     },
     {
@@ -1481,7 +1481,7 @@
     },
     {
       "label": "bảo hiểm",
-      "n": 90,
+      "n": 91,
       "slug": "bao-hiem"
     },
     {
@@ -1531,7 +1531,7 @@
     },
     {
       "label": "kinh tế vĩ mô",
-      "n": 26,
+      "n": 27,
       "slug": "kinh-te-vi-mo"
     },
     {
@@ -3162,7 +3162,21 @@
     11734,
     11735,
     11725,
-    11720
+    11720,
+    11821,
+    11816,
+    11811,
+    11813,
+    11817,
+    11815,
+    11812,
+    11820,
+    11819,
+    11822,
+    11814,
+    11823,
+    11824,
+    11818
   ],
   "salt": "50dXbU+UEP6nLFPfl4/GpQ==",
   "site": "Kho tin",
