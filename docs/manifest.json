@@ -1330,48 +1330,48 @@
     {
       "d": "2026-12-08",
       "months": "2026-12",
-      "n": 106
+      "n": 124
     }
   ],
   "entities": [
     {
       "label": "AI",
-      "n": 5535,
+      "n": 5545,
       "slug": "ai"
     },
     {
       "label": "đầu tư",
-      "n": 1017,
+      "n": 1018,
       "slug": "dau-tu"
     },
     {
       "label": "luật",
-      "n": 856,
+      "n": 857,
       "slug": "luat"
     },
     {
       "label": "doanh nghiệp",
-      "n": 733,
+      "n": 735,
       "slug": "doanh-nghiep"
     },
     {
       "label": "dữ liệu",
-      "n": 676,
+      "n": 678,
       "slug": "du-lieu"
     },
     {
       "label": "công nghệ",
-      "n": 661,
+      "n": 665,
       "slug": "cong-nghe"
     },
     {
       "label": "chính phủ",
-      "n": 631,
+      "n": 632,
       "slug": "chinh-phu"
     },
     {
       "label": "chip",
-      "n": 589,
+      "n": 591,
       "slug": "chip"
     },
     {
@@ -1386,12 +1386,12 @@
     },
     {
       "label": "ngân hàng",
-      "n": 469,
+      "n": 471,
       "slug": "ngan-hang"
     },
     {
       "label": "đảng",
-      "n": 427,
+      "n": 428,
       "slug": "dang"
     },
     {
@@ -1401,7 +1401,7 @@
     },
     {
       "label": "xuất khẩu",
-      "n": 384,
+      "n": 385,
       "slug": "xuat-khau"
     },
     {
@@ -1411,7 +1411,7 @@
     },
     {
       "label": "chiến tranh",
-      "n": 333,
+      "n": 334,
       "slug": "chien-tranh"
     },
     {
@@ -1451,7 +1451,7 @@
     },
     {
       "label": "chứng khoán",
-      "n": 172,
+      "n": 173,
       "slug": "chung-khoan"
     },
     {
@@ -1466,7 +1466,7 @@
     },
     {
       "label": "pháp lý",
-      "n": 156,
+      "n": 157,
       "slug": "phap-ly"
     },
     {
@@ -1486,12 +1486,12 @@
     },
     {
       "label": "bảo hiểm",
-      "n": 91,
+      "n": 92,
       "slug": "bao-hiem"
     },
     {
       "label": "cải cách",
-      "n": 87,
+      "n": 89,
       "slug": "cai-cach"
     },
     {
@@ -1521,7 +1521,7 @@
     },
     {
       "label": "khởi nghiệp",
-      "n": 40,
+      "n": 41,
       "slug": "khoi-nghiep"
     },
     {
@@ -1536,7 +1536,7 @@
     },
     {
       "label": "kinh tế vĩ mô",
-      "n": 27,
+      "n": 28,
       "slug": "kinh-te-vi-mo"
     },
     {
@@ -3181,7 +3181,25 @@
     11823,
     11824,
     11818,
-    11817
+    11817,
+    11904,
+    11907,
+    11911,
+    11908,
+    11901,
+    11912,
+    11902,
+    11918,
+    11917,
+    11909,
+    11905,
+    11903,
+    11910,
+    11906,
+    11913,
+    11914,
+    11916,
+    11915
   ],
   "salt": "50dXbU+UEP6nLFPfl4/GpQ==",
   "site": "Kho tin",
