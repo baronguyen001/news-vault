@@ -1335,18 +1335,18 @@
     {
       "d": "2026-12-09",
       "months": "2026-12",
-      "n": 103
+      "n": 121
     }
   ],
   "entities": [
     {
       "label": "AI",
-      "n": 5569,
+      "n": 5580,
       "slug": "ai"
     },
     {
       "label": "đầu tư",
-      "n": 1022,
+      "n": 1023,
       "slug": "dau-tu"
     },
     {
@@ -1356,17 +1356,17 @@
     },
     {
       "label": "doanh nghiệp",
-      "n": 738,
+      "n": 742,
       "slug": "doanh-nghiep"
     },
     {
       "label": "dữ liệu",
-      "n": 681,
+      "n": 683,
       "slug": "du-lieu"
     },
     {
       "label": "công nghệ",
-      "n": 667,
+      "n": 669,
       "slug": "cong-nghe"
     },
     {
@@ -1381,7 +1381,7 @@
     },
     {
       "label": "thuế",
-      "n": 526,
+      "n": 527,
       "slug": "thue"
     },
     {
@@ -1401,17 +1401,17 @@
     },
     {
       "label": "xuất khẩu",
-      "n": 389,
+      "n": 391,
       "slug": "xuat-khau"
     },
     {
       "label": "lãi suất",
-      "n": 387,
+      "n": 388,
       "slug": "lai-suat"
     },
     {
       "label": "chính sách",
-      "n": 383,
+      "n": 384,
       "slug": "chinh-sach"
     },
     {
@@ -1481,7 +1481,7 @@
     },
     {
       "label": "thuế quan",
-      "n": 137,
+      "n": 138,
       "slug": "thue-quan"
     },
     {
@@ -1505,14 +1505,14 @@
       "slug": "hanh-chinh"
     },
     {
+      "label": "bộ chính trị",
+      "n": 65,
+      "slug": "bo-chinh-tri"
+    },
+    {
       "label": "bất động sản",
       "n": 64,
       "slug": "bat-dong-san"
-    },
-    {
-      "label": "bộ chính trị",
-      "n": 64,
-      "slug": "bo-chinh-tri"
     },
     {
       "label": "thông tư",
@@ -3204,7 +3204,25 @@
     11914,
     11916,
     11915,
-    11913
+    11913,
+    11993,
+    11994,
+    11991,
+    12007,
+    11996,
+    11992,
+    12002,
+    12005,
+    12004,
+    12001,
+    12003,
+    12000,
+    11995,
+    12008,
+    11998,
+    12006,
+    11999,
+    11997
   ],
   "salt": "50dXbU+UEP6nLFPfl4/GpQ==",
   "site": "Kho tin",
