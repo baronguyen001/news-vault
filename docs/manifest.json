@@ -1335,13 +1335,13 @@
     {
       "d": "2026-12-09",
       "months": "2026-12",
-      "n": 123
+      "n": 179
     }
   ],
   "entities": [
     {
       "label": "AI",
-      "n": 5581,
+      "n": 5583,
       "slug": "ai"
     },
     {
@@ -1356,12 +1356,12 @@
     },
     {
       "label": "doanh nghiệp",
-      "n": 741,
+      "n": 742,
       "slug": "doanh-nghiep"
     },
     {
       "label": "dữ liệu",
-      "n": 683,
+      "n": 684,
       "slug": "du-lieu"
     },
     {
@@ -1411,7 +1411,7 @@
     },
     {
       "label": "chính sách",
-      "n": 384,
+      "n": 383,
       "slug": "chinh-sach"
     },
     {
@@ -1461,7 +1461,7 @@
     },
     {
       "label": "nhập khẩu",
-      "n": 165,
+      "n": 166,
       "slug": "nhap-khau"
     },
     {
