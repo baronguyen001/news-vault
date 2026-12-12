@@ -3,17 +3,24 @@
   "home_page_url": "https://baronguyen001.github.io/news-vault",
   "items": [
     {
+      "date_published": "2026-12-12T00:00:00+07:00",
+      "id": "urn:news-vault:day:2026-12-12",
+      "summary": "Chính trị/Chính sách 20 · Xung đột/Chiến tranh 14 · Công nghệ/AI 13 · Pháp luật/Nghị định 11 · Chứng khoán 5 · Kinh tế/Tài chính 3 · Crypto 1 · Văn hóa/Xã hội 1",
+      "title": "12/12/2026 — 90 tin",
+      "url": "https://baronguyen001.github.io/news-vault/d/2026-12-12/"
+    },
+    {
       "date_published": "2026-12-11T00:00:00+07:00",
       "id": "urn:news-vault:day:2026-12-11",
       "summary": "Chính trị/Chính sách 24 · Công nghệ/AI 21 · Kinh tế/Tài chính 20 · Xung đột/Chiến tranh 13 · Pháp luật/Nghị định 6 · Chứng khoán 3 · Crypto 3 · Văn hóa/Xã hội 1",
-      "title": "11/12/2026 — 197 tin",
+      "title": "11/12/2026 — 216 tin",
       "url": "https://baronguyen001.github.io/news-vault/d/2026-12-11/"
     },
     {
       "date_published": "2026-12-10T00:00:00+07:00",
       "id": "urn:news-vault:day:2026-12-10",
       "summary": "Chính trị/Chính sách 22 · Kinh tế/Tài chính 16 · Công nghệ/AI 14 · Xung đột/Chiến tranh 12 · Pháp luật/Nghị định 6 · Crypto 4 · Chứng khoán 1 · Khác 1",
-      "title": "10/12/2026 — 202 tin",
+      "title": "10/12/2026 — 203 tin",
       "url": "https://baronguyen001.github.io/news-vault/d/2026-12-10/"
     },
     {
@@ -414,13 +421,6 @@
       "summary": "Kinh tế/Tài chính 14 · Xung đột/Chiến tranh 12 · Chính trị/Chính sách 9 · Công nghệ/AI 6 · Chứng khoán 1 · Crypto 1 · Pháp luật/Nghị định 1",
       "title": "14/10/2026 — 168 tin",
       "url": "https://baronguyen001.github.io/news-vault/d/2026-10-14/"
-    },
-    {
-      "date_published": "2026-10-13T00:00:00+07:00",
-      "id": "urn:news-vault:day:2026-10-13",
-      "summary": "Công nghệ/AI 9 · Chính trị/Chính sách 5 · Kinh tế/Tài chính 4 · Crypto 2 · Chứng khoán 1 · Xung đột/Chiến tranh 1",
-      "title": "13/10/2026 — 122 tin",
-      "url": "https://baronguyen001.github.io/news-vault/d/2026-10-13/"
     }
   ],
   "title": "Kho tin",
