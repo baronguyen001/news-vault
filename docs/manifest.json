@@ -1350,43 +1350,43 @@
     {
       "d": "2026-12-12",
       "months": "2026-12",
-      "n": 90
+      "n": 115
     }
   ],
   "entities": [
     {
       "label": "AI",
-      "n": 5697,
+      "n": 5710,
       "slug": "ai"
     },
     {
       "label": "đầu tư",
-      "n": 1037,
+      "n": 1039,
       "slug": "dau-tu"
     },
     {
       "label": "luật",
-      "n": 896,
+      "n": 897,
       "slug": "luat"
     },
     {
       "label": "doanh nghiệp",
-      "n": 758,
+      "n": 761,
       "slug": "doanh-nghiep"
     },
     {
       "label": "dữ liệu",
-      "n": 699,
+      "n": 702,
       "slug": "du-lieu"
     },
     {
       "label": "công nghệ",
-      "n": 677,
+      "n": 680,
       "slug": "cong-nghe"
     },
     {
       "label": "chính phủ",
-      "n": 650,
+      "n": 652,
       "slug": "chinh-phu"
     },
     {
@@ -1396,7 +1396,7 @@
     },
     {
       "label": "thuế",
-      "n": 537,
+      "n": 538,
       "slug": "thue"
     },
     {
@@ -1406,12 +1406,12 @@
     },
     {
       "label": "ngân hàng",
-      "n": 479,
+      "n": 480,
       "slug": "ngan-hang"
     },
     {
       "label": "đảng",
-      "n": 437,
+      "n": 438,
       "slug": "dang"
     },
     {
@@ -1421,7 +1421,7 @@
     },
     {
       "label": "lãi suất",
-      "n": 393,
+      "n": 395,
       "slug": "lai-suat"
     },
     {
@@ -1435,18 +1435,18 @@
       "slug": "chien-tranh"
     },
     {
-      "label": "trung ương",
-      "n": 310,
-      "slug": "trung-uong"
-    },
-    {
       "label": "lạm phát",
-      "n": 309,
+      "n": 312,
       "slug": "lam-phat"
     },
     {
+      "label": "trung ương",
+      "n": 311,
+      "slug": "trung-uong"
+    },
+    {
       "label": "năng lượng",
-      "n": 292,
+      "n": 296,
       "slug": "nang-luong"
     },
     {
@@ -1476,7 +1476,7 @@
     },
     {
       "label": "nhập khẩu",
-      "n": 169,
+      "n": 170,
       "slug": "nhap-khau"
     },
     {
@@ -1516,7 +1516,7 @@
     },
     {
       "label": "hành chính",
-      "n": 86,
+      "n": 87,
       "slug": "hanh-chinh"
     },
     {
@@ -3269,7 +3269,32 @@
     12169,
     12162,
     12170,
-    12165
+    12165,
+    12247,
+    12259,
+    12264,
+    12248,
+    12262,
+    12251,
+    12267,
+    12249,
+    12269,
+    12260,
+    12263,
+    12261,
+    12265,
+    12255,
+    12257,
+    12256,
+    12258,
+    12250,
+    12254,
+    12270,
+    12246,
+    12266,
+    12253,
+    12252,
+    12268
   ],
   "salt": "50dXbU+UEP6nLFPfl4/GpQ==",
   "site": "Kho tin",
