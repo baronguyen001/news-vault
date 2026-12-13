@@ -3,10 +3,17 @@
   "home_page_url": "https://baronguyen001.github.io/news-vault",
   "items": [
     {
+      "date_published": "2026-12-13T00:00:00+07:00",
+      "id": "urn:news-vault:day:2026-12-13",
+      "summary": "Chính trị/Chính sách 18 · Công nghệ/AI 15 · Pháp luật/Nghị định 10 · Kinh tế/Tài chính 8 · Xung đột/Chiến tranh 8 · Chứng khoán 2 · Crypto 2 · Văn hóa/Xã hội 1",
+      "title": "13/12/2026 — 90 tin",
+      "url": "https://baronguyen001.github.io/news-vault/d/2026-12-13/"
+    },
+    {
       "date_published": "2026-12-12T00:00:00+07:00",
       "id": "urn:news-vault:day:2026-12-12",
       "summary": "Chính trị/Chính sách 20 · Công nghệ/AI 20 · Xung đột/Chiến tranh 18 · Pháp luật/Nghị định 13 · Crypto 9 · Kinh tế/Tài chính 9 · Chứng khoán 5 · Văn hóa/Xã hội 1",
-      "title": "12/12/2026 — 165 tin",
+      "title": "12/12/2026 — 188 tin",
       "url": "https://baronguyen001.github.io/news-vault/d/2026-12-12/"
     },
     {
@@ -414,13 +421,6 @@
       "summary": "Xung đột/Chiến tranh 17 · Chính trị/Chính sách 12 · Công nghệ/AI 9 · Kinh tế/Tài chính 6 · Chứng khoán 3 · Pháp luật/Nghị định 1",
       "title": "15/10/2026 — 181 tin",
       "url": "https://baronguyen001.github.io/news-vault/d/2026-10-15/"
-    },
-    {
-      "date_published": "2026-10-14T00:00:00+07:00",
-      "id": "urn:news-vault:day:2026-10-14",
-      "summary": "Kinh tế/Tài chính 14 · Xung đột/Chiến tranh 12 · Chính trị/Chính sách 9 · Công nghệ/AI 6 · Chứng khoán 1 · Crypto 1 · Pháp luật/Nghị định 1",
-      "title": "14/10/2026 — 168 tin",
-      "url": "https://baronguyen001.github.io/news-vault/d/2026-10-14/"
     }
   ],
   "title": "Kho tin",
