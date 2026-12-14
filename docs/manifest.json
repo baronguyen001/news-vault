@@ -1355,79 +1355,84 @@
     {
       "d": "2026-12-13",
       "months": "2026-12",
-      "n": 174
+      "n": 192
+    },
+    {
+      "d": "2026-12-14",
+      "months": "2026-12",
+      "n": 105
     }
   ],
   "entities": [
     {
       "label": "AI",
-      "n": 5755,
+      "n": 5804,
       "slug": "ai"
     },
     {
       "label": "đầu tư",
-      "n": 1046,
+      "n": 1049,
       "slug": "dau-tu"
     },
     {
       "label": "luật",
-      "n": 905,
+      "n": 911,
       "slug": "luat"
     },
     {
       "label": "doanh nghiệp",
-      "n": 767,
+      "n": 771,
       "slug": "doanh-nghiep"
     },
     {
       "label": "dữ liệu",
-      "n": 711,
+      "n": 716,
       "slug": "du-lieu"
     },
     {
       "label": "công nghệ",
-      "n": 685,
+      "n": 688,
       "slug": "cong-nghe"
     },
     {
       "label": "chính phủ",
-      "n": 654,
+      "n": 658,
       "slug": "chinh-phu"
     },
     {
       "label": "chip",
-      "n": 615,
+      "n": 621,
       "slug": "chip"
     },
     {
       "label": "thuế",
-      "n": 544,
+      "n": 546,
       "slug": "thue"
     },
     {
       "label": "quốc hội",
-      "n": 535,
+      "n": 538,
       "slug": "quoc-hoi"
     },
     {
       "label": "ngân hàng",
-      "n": 481,
+      "n": 484,
       "slug": "ngan-hang"
     },
     {
       "label": "đảng",
-      "n": 443,
+      "n": 444,
       "slug": "dang"
     },
     {
-      "label": "xuất khẩu",
-      "n": 399,
-      "slug": "xuat-khau"
+      "label": "lãi suất",
+      "n": 401,
+      "slug": "lai-suat"
     },
     {
-      "label": "lãi suất",
-      "n": 398,
-      "slug": "lai-suat"
+      "label": "xuất khẩu",
+      "n": 401,
+      "slug": "xuat-khau"
     },
     {
       "label": "chính sách",
@@ -1436,22 +1441,22 @@
     },
     {
       "label": "chiến tranh",
-      "n": 344,
+      "n": 345,
       "slug": "chien-tranh"
     },
     {
       "label": "lạm phát",
-      "n": 313,
+      "n": 314,
       "slug": "lam-phat"
     },
     {
       "label": "trung ương",
-      "n": 311,
+      "n": 313,
       "slug": "trung-uong"
     },
     {
       "label": "năng lượng",
-      "n": 298,
+      "n": 300,
       "slug": "nang-luong"
     },
     {
@@ -1471,7 +1476,7 @@
     },
     {
       "label": "trừng phạt",
-      "n": 183,
+      "n": 184,
       "slug": "trung-phat"
     },
     {
@@ -1491,7 +1496,7 @@
     },
     {
       "label": "nghị định",
-      "n": 165,
+      "n": 166,
       "slug": "nghi-dinh"
     },
     {
@@ -1501,8 +1506,13 @@
     },
     {
       "label": "thuế quan",
-      "n": 141,
+      "n": 142,
       "slug": "thue-quan"
+    },
+    {
+      "label": "bảo hiểm",
+      "n": 99,
+      "slug": "bao-hiem"
     },
     {
       "label": "startup",
@@ -1510,13 +1520,8 @@
       "slug": "startup"
     },
     {
-      "label": "bảo hiểm",
-      "n": 97,
-      "slug": "bao-hiem"
-    },
-    {
       "label": "cải cách",
-      "n": 89,
+      "n": 90,
       "slug": "cai-cach"
     },
     {
@@ -1526,7 +1531,7 @@
     },
     {
       "label": "bộ chính trị",
-      "n": 67,
+      "n": 68,
       "slug": "bo-chinh-tri"
     },
     {
@@ -1561,7 +1566,7 @@
     },
     {
       "label": "kinh tế vĩ mô",
-      "n": 28,
+      "n": 29,
       "slug": "kinh-te-vi-mo"
     },
     {
@@ -1800,7 +1805,7 @@
       "slug": "xay-dung-dang"
     }
   ],
-  "generated_at": "2026-12-13T23:59:59+07:00",
+  "generated_at": "2026-12-14T23:59:59+07:00",
   "kdf_iterations": 250000,
   "months": [
     "2025-08",
@@ -3326,6 +3331,29 @@
   "salt": "50dXbU+UEP6nLFPfl4/GpQ==",
   "site": "Kho tin",
   "substack": [
+    "2785",
+    "2782",
+    "2794",
+    "2777",
+    "2784",
+    "2795",
+    "2783",
+    "2780",
+    "2786",
+    "2797",
+    "2791",
+    "2775",
+    "2796",
+    "2781",
+    "2776",
+    "2779",
+    "2798",
+    "2774",
+    "2792",
+    "2790",
+    "2788",
+    "2789",
+    "2793",
     "2762",
     "2759",
     "2767",
@@ -6100,6 +6128,11 @@
       "e": "2026-12-13",
       "s": "2026-12-07",
       "w": "2026-W50"
+    },
+    {
+      "e": "2026-12-20",
+      "s": "2026-12-14",
+      "w": "2026-W51"
     }
   ]
 }
