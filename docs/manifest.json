@@ -1360,13 +1360,13 @@
     {
       "d": "2026-12-14",
       "months": "2026-12",
-      "n": 105
+      "n": 122
     }
   ],
   "entities": [
     {
       "label": "AI",
-      "n": 5804,
+      "n": 5817,
       "slug": "ai"
     },
     {
@@ -1376,27 +1376,27 @@
     },
     {
       "label": "luật",
-      "n": 911,
+      "n": 912,
       "slug": "luat"
     },
     {
       "label": "doanh nghiệp",
-      "n": 771,
+      "n": 773,
       "slug": "doanh-nghiep"
     },
     {
       "label": "dữ liệu",
-      "n": 716,
+      "n": 717,
       "slug": "du-lieu"
     },
     {
       "label": "công nghệ",
-      "n": 688,
+      "n": 689,
       "slug": "cong-nghe"
     },
     {
       "label": "chính phủ",
-      "n": 658,
+      "n": 659,
       "slug": "chinh-phu"
     },
     {
@@ -1406,17 +1406,17 @@
     },
     {
       "label": "thuế",
-      "n": 546,
+      "n": 547,
       "slug": "thue"
     },
     {
       "label": "quốc hội",
-      "n": 538,
+      "n": 539,
       "slug": "quoc-hoi"
     },
     {
       "label": "ngân hàng",
-      "n": 484,
+      "n": 486,
       "slug": "ngan-hang"
     },
     {
@@ -1441,17 +1441,17 @@
     },
     {
       "label": "chiến tranh",
-      "n": 345,
+      "n": 347,
       "slug": "chien-tranh"
     },
     {
       "label": "lạm phát",
-      "n": 314,
+      "n": 315,
       "slug": "lam-phat"
     },
     {
       "label": "trung ương",
-      "n": 313,
+      "n": 314,
       "slug": "trung-uong"
     },
     {
@@ -1461,7 +1461,7 @@
     },
     {
       "label": "trí tuệ nhân tạo",
-      "n": 288,
+      "n": 289,
       "slug": "tri-tue-nhan-tao"
     },
     {
@@ -1491,7 +1491,7 @@
     },
     {
       "label": "pháp lý",
-      "n": 167,
+      "n": 168,
       "slug": "phap-ly"
     },
     {
@@ -1506,7 +1506,7 @@
     },
     {
       "label": "thuế quan",
-      "n": 142,
+      "n": 143,
       "slug": "thue-quan"
     },
     {
@@ -1561,7 +1561,7 @@
     },
     {
       "label": "blockchain",
-      "n": 30,
+      "n": 31,
       "slug": "blockchain"
     },
     {
@@ -3326,7 +3326,24 @@
     12348,
     12347,
     12357,
-    12349
+    12349,
+    12434,
+    12444,
+    12435,
+    12442,
+    12447,
+    12445,
+    12437,
+    12446,
+    12432,
+    12439,
+    12443,
+    12441,
+    12438,
+    12448,
+    12433,
+    12436,
+    12440
   ],
   "salt": "50dXbU+UEP6nLFPfl4/GpQ==",
   "site": "Kho tin",
