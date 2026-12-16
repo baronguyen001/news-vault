@@ -1365,58 +1365,63 @@
     {
       "d": "2026-12-15",
       "months": "2026-12",
-      "n": 195
+      "n": 216
+    },
+    {
+      "d": "2026-12-16",
+      "months": "2026-12",
+      "n": 120
     }
   ],
   "entities": [
     {
       "label": "AI",
-      "n": 5872,
+      "n": 5909,
       "slug": "ai"
     },
     {
       "label": "đầu tư",
-      "n": 1054,
+      "n": 1061,
       "slug": "dau-tu"
     },
     {
       "label": "luật",
-      "n": 920,
+      "n": 925,
       "slug": "luat"
     },
     {
       "label": "doanh nghiệp",
-      "n": 779,
+      "n": 784,
       "slug": "doanh-nghiep"
     },
     {
       "label": "dữ liệu",
-      "n": 725,
+      "n": 730,
       "slug": "du-lieu"
     },
     {
       "label": "công nghệ",
-      "n": 690,
+      "n": 693,
       "slug": "cong-nghe"
     },
     {
       "label": "chính phủ",
-      "n": 662,
+      "n": 671,
       "slug": "chinh-phu"
     },
     {
       "label": "chip",
-      "n": 630,
+      "n": 637,
       "slug": "chip"
     },
     {
       "label": "thuế",
-      "n": 549,
+      "n": 554,
       "slug": "thue"
     },
     {
       "label": "quốc hội",
-      "n": 539,
+      "n": 541,
       "slug": "quoc-hoi"
     },
     {
@@ -1426,32 +1431,32 @@
     },
     {
       "label": "đảng",
-      "n": 448,
+      "n": 449,
       "slug": "dang"
     },
     {
       "label": "xuất khẩu",
-      "n": 408,
+      "n": 414,
       "slug": "xuat-khau"
     },
     {
       "label": "lãi suất",
-      "n": 404,
+      "n": 405,
       "slug": "lai-suat"
     },
     {
       "label": "chính sách",
-      "n": 391,
+      "n": 392,
       "slug": "chinh-sach"
     },
     {
       "label": "chiến tranh",
-      "n": 349,
+      "n": 352,
       "slug": "chien-tranh"
     },
     {
       "label": "lạm phát",
-      "n": 317,
+      "n": 319,
       "slug": "lam-phat"
     },
     {
@@ -1461,57 +1466,57 @@
     },
     {
       "label": "năng lượng",
-      "n": 303,
+      "n": 304,
       "slug": "nang-luong"
     },
     {
       "label": "trí tuệ nhân tạo",
-      "n": 289,
+      "n": 290,
       "slug": "tri-tue-nhan-tao"
     },
     {
       "label": "xung đột",
-      "n": 275,
+      "n": 276,
       "slug": "xung-dot"
     },
     {
       "label": "nghị quyết",
-      "n": 228,
+      "n": 230,
       "slug": "nghi-quyet"
     },
     {
       "label": "trừng phạt",
-      "n": 185,
+      "n": 186,
       "slug": "trung-phat"
     },
     {
       "label": "chứng khoán",
-      "n": 178,
+      "n": 179,
       "slug": "chung-khoan"
     },
     {
       "label": "nhập khẩu",
-      "n": 172,
+      "n": 173,
       "slug": "nhap-khau"
     },
     {
       "label": "nghị định",
-      "n": 168,
+      "n": 172,
       "slug": "nghi-dinh"
     },
     {
       "label": "pháp lý",
-      "n": 168,
+      "n": 169,
       "slug": "phap-ly"
     },
     {
       "label": "bán dẫn",
-      "n": 153,
+      "n": 154,
       "slug": "ban-dan"
     },
     {
       "label": "thuế quan",
-      "n": 143,
+      "n": 144,
       "slug": "thue-quan"
     },
     {
@@ -1526,7 +1531,7 @@
     },
     {
       "label": "cải cách",
-      "n": 90,
+      "n": 91,
       "slug": "cai-cach"
     },
     {
@@ -1541,18 +1546,18 @@
     },
     {
       "label": "bất động sản",
-      "n": 66,
+      "n": 67,
       "slug": "bat-dong-san"
+    },
+    {
+      "label": "thông tư",
+      "n": 49,
+      "slug": "thong-tu"
     },
     {
       "label": "xe điện",
       "n": 49,
       "slug": "xe-dien"
-    },
-    {
-      "label": "thông tư",
-      "n": 48,
-      "slug": "thong-tu"
     },
     {
       "label": "khởi nghiệp",
@@ -1586,7 +1591,7 @@
     },
     {
       "label": "chỉ thị",
-      "n": 19,
+      "n": 20,
       "slug": "chi-thi"
     },
     {
@@ -1810,7 +1815,7 @@
       "slug": "xay-dung-dang"
     }
   ],
-  "generated_at": "2026-12-15T23:59:59+07:00",
+  "generated_at": "2026-12-16T23:59:59+07:00",
   "kdf_iterations": 250000,
   "months": [
     "2025-08",
@@ -3368,6 +3373,31 @@
   "salt": "50dXbU+UEP6nLFPfl4/GpQ==",
   "site": "Kho tin",
   "substack": [
+    "2838",
+    "2836",
+    "2844",
+    "2852",
+    "2854",
+    "2829",
+    "2850",
+    "2837",
+    "2851",
+    "2832",
+    "2827",
+    "2834",
+    "2828",
+    "2845",
+    "2833",
+    "2849",
+    "2853",
+    "2826",
+    "2843",
+    "2848",
+    "2840",
+    "2841",
+    "2839",
+    "2842",
+    "2831",
     "2815",
     "2813",
     "2824",
