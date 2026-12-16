@@ -1370,38 +1370,38 @@
     {
       "d": "2026-12-16",
       "months": "2026-12",
-      "n": 120
+      "n": 139
     }
   ],
   "entities": [
     {
       "label": "AI",
-      "n": 5909,
+      "n": 5923,
       "slug": "ai"
     },
     {
       "label": "đầu tư",
-      "n": 1061,
+      "n": 1063,
       "slug": "dau-tu"
     },
     {
       "label": "luật",
-      "n": 925,
+      "n": 926,
       "slug": "luat"
     },
     {
       "label": "doanh nghiệp",
-      "n": 784,
+      "n": 785,
       "slug": "doanh-nghiep"
     },
     {
       "label": "dữ liệu",
-      "n": 730,
+      "n": 734,
       "slug": "du-lieu"
     },
     {
       "label": "công nghệ",
-      "n": 693,
+      "n": 694,
       "slug": "cong-nghe"
     },
     {
@@ -1421,17 +1421,17 @@
     },
     {
       "label": "quốc hội",
-      "n": 541,
+      "n": 542,
       "slug": "quoc-hoi"
     },
     {
       "label": "ngân hàng",
-      "n": 490,
+      "n": 491,
       "slug": "ngan-hang"
     },
     {
       "label": "đảng",
-      "n": 449,
+      "n": 450,
       "slug": "dang"
     },
     {
@@ -1441,22 +1441,22 @@
     },
     {
       "label": "lãi suất",
-      "n": 405,
+      "n": 407,
       "slug": "lai-suat"
     },
     {
       "label": "chính sách",
-      "n": 392,
+      "n": 393,
       "slug": "chinh-sach"
     },
     {
       "label": "chiến tranh",
-      "n": 352,
+      "n": 353,
       "slug": "chien-tranh"
     },
     {
       "label": "lạm phát",
-      "n": 319,
+      "n": 320,
       "slug": "lam-phat"
     },
     {
@@ -1491,7 +1491,7 @@
     },
     {
       "label": "chứng khoán",
-      "n": 179,
+      "n": 180,
       "slug": "chung-khoan"
     },
     {
@@ -3368,7 +3368,26 @@
     12546,
     12538,
     12536,
-    12539
+    12539,
+    12645,
+    12642,
+    12641,
+    12633,
+    12634,
+    12638,
+    12640,
+    12636,
+    12644,
+    12637,
+    12635,
+    12643,
+    12647,
+    12649,
+    12646,
+    12639,
+    12631,
+    12648,
+    12632
   ],
   "salt": "50dXbU+UEP6nLFPfl4/GpQ==",
   "site": "Kho tin",
