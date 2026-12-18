@@ -17,6 +17,11 @@ _AI_HUB_VARS = (
     # The direct-Ollama safety net must stay off unless a test turns it on.
     "OLLAMA_API_KEY",
     "OLLAMA_BASE_URL",
+    "LOCAL_LLM_URL",
+    "LOCAL_LLM_MODEL",
+    "LOCAL_LLM_NUM_CTX",
+    "LOCAL_LLM_MAX_PROMPT_CHARS",
+    "LOCAL_LLM_TIMEOUT",
     "NEWSVAULT_CODEX_FALLBACK",
     "NEWSVAULT_AGY_FALLBACK",
     "NEWSVAULT_HAIKU_FALLBACK",

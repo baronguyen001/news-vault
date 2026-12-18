@@ -169,7 +169,8 @@ def _hub_configured() -> bool:
 def is_available() -> bool:
     """True when at least one route works: the hub, or the direct Ollama safety net."""
     return (_hub_configured() or bool(ollama_api_key()) or codex_fallback.is_usable()
-            or cli_fallback.agy_usable() or cli_fallback.haiku_usable())
+            or cli_fallback.agy_usable() or cli_fallback.haiku_usable()
+            or bool(os.environ.get("LOCAL_LLM_URL", "").strip()))
 
 
 def _scrub(text: str) -> str:
@@ -210,7 +211,54 @@ def chat_json(
                 return _ollama_chat_json(prompt, max_tokens, temperature, model, timeout)
             except RuntimeError as exc:
                 error = f"{error}; Ollama direct: {_scrub(str(exc))[:200]}"
-        return _cli_chain_json(prompt, error, timeout)
+        try:
+            return _cli_chain_json(prompt, error, timeout)
+        except RuntimeError as exc:
+            if not os.environ.get("LOCAL_LLM_URL", "").strip():
+                raise
+            error = _scrub(str(exc))
+            logger.warning("%s; trying local GPU Ollama", error[:200])
+            try:
+                return _local_chat_json(prompt, temperature)
+            except RuntimeError as local_exc:
+                raise RuntimeError(f"{error}; local: {_scrub(str(local_exc))[:200]}") from None
+
+
+def _local_positive_int(name: str, default: int) -> int:
+    try:
+        return max(1, int(os.environ.get(name, str(default))))
+    except ValueError:
+        return default
+
+
+def _local_chat_json(prompt: str, temperature: float) -> dict[str, Any]:
+    """Last resort: native Ollama on the LAN, with a short instruction-first prompt."""
+    url = os.environ.get("LOCAL_LLM_URL", "").strip().rstrip("/")
+    model = os.environ.get("LOCAL_LLM_MODEL", "qwen3:4b-instruct-2507-q4_K_M")
+    # Brief prompts put instructions first and data last. Keep that prefix intact
+    # within the cap, dropping only the trailing data (or tail of an opaque prompt).
+    limit = _local_positive_int("LOCAL_LLM_MAX_PROMPT_CHARS", 12000)
+    payload = {
+        "model": model,
+        "stream": False,
+        "format": "json",
+        "messages": [{"role": "user", "content": prompt[:limit]}],
+        "options": {
+            "num_ctx": _local_positive_int("LOCAL_LLM_NUM_CTX", 8192),
+            "temperature": temperature,
+        },
+    }
+    try:
+        response = requests.post(
+            f"{url}/api/chat", json=payload,
+            timeout=_local_positive_int("LOCAL_LLM_TIMEOUT", 180),
+        )
+        response.raise_for_status()
+        parsed = _parse_object(response.json()["message"]["content"])
+    except (requests.RequestException, ValueError, KeyError, TypeError, RuntimeError) as exc:
+        raise RuntimeError(f"Local Ollama {model}: {_scrub(str(exc))[:200]}") from None
+    logger.warning("Local GPU Ollama rescued an LLM call; model=%s", model)
+    return parsed
 
 
 _codex_rescue_logged = False
