@@ -1385,53 +1385,53 @@
     {
       "d": "2026-12-19",
       "months": "2026-12",
-      "n": 151
+      "n": 174
     }
   ],
   "entities": [
     {
       "label": "AI",
-      "n": 6070,
+      "n": 6086,
       "slug": "ai"
     },
     {
       "label": "đầu tư",
-      "n": 1081,
+      "n": 1085,
       "slug": "dau-tu"
     },
     {
       "label": "luật",
-      "n": 941,
+      "n": 942,
       "slug": "luat"
     },
     {
       "label": "doanh nghiệp",
-      "n": 806,
+      "n": 811,
       "slug": "doanh-nghiep"
     },
     {
       "label": "dữ liệu",
-      "n": 748,
+      "n": 751,
       "slug": "du-lieu"
     },
     {
       "label": "công nghệ",
-      "n": 704,
+      "n": 709,
       "slug": "cong-nghe"
     },
     {
       "label": "chính phủ",
-      "n": 689,
+      "n": 690,
       "slug": "chinh-phu"
     },
     {
       "label": "chip",
-      "n": 668,
+      "n": 669,
       "slug": "chip"
     },
     {
       "label": "thuế",
-      "n": 560,
+      "n": 561,
       "slug": "thue"
     },
     {
@@ -1441,32 +1441,32 @@
     },
     {
       "label": "ngân hàng",
-      "n": 505,
+      "n": 508,
       "slug": "ngan-hang"
     },
     {
       "label": "đảng",
-      "n": 453,
+      "n": 454,
       "slug": "dang"
     },
     {
       "label": "xuất khẩu",
-      "n": 429,
+      "n": 430,
       "slug": "xuat-khau"
     },
     {
       "label": "lãi suất",
-      "n": 417,
+      "n": 418,
       "slug": "lai-suat"
     },
     {
       "label": "chính sách",
-      "n": 399,
+      "n": 401,
       "slug": "chinh-sach"
     },
     {
       "label": "chiến tranh",
-      "n": 360,
+      "n": 362,
       "slug": "chien-tranh"
     },
     {
@@ -1481,7 +1481,7 @@
     },
     {
       "label": "năng lượng",
-      "n": 308,
+      "n": 309,
       "slug": "nang-luong"
     },
     {
@@ -1516,7 +1516,7 @@
     },
     {
       "label": "nhập khẩu",
-      "n": 174,
+      "n": 175,
       "slug": "nhap-khau"
     },
     {
@@ -1531,12 +1531,12 @@
     },
     {
       "label": "thuế quan",
-      "n": 147,
+      "n": 148,
       "slug": "thue-quan"
     },
     {
       "label": "bảo hiểm",
-      "n": 102,
+      "n": 103,
       "slug": "bao-hiem"
     },
     {
@@ -3447,7 +3447,30 @@
     12803,
     12812,
     12825,
-    12815
+    12815,
+    12929,
+    12913,
+    12926,
+    12930,
+    12931,
+    12924,
+    12921,
+    12909,
+    12916,
+    12912,
+    12928,
+    12927,
+    12910,
+    12915,
+    12918,
+    12911,
+    12919,
+    12917,
+    12914,
+    12920,
+    12922,
+    12923,
+    12925
   ],
   "salt": "50dXbU+UEP6nLFPfl4/GpQ==",
   "site": "Kho tin",
