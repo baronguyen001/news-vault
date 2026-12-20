@@ -1385,33 +1385,38 @@
     {
       "d": "2026-12-19",
       "months": "2026-12",
-      "n": 188
+      "n": 207
+    },
+    {
+      "d": "2026-12-20",
+      "months": "2026-12",
+      "n": 147
     }
   ],
   "entities": [
     {
       "label": "AI",
-      "n": 6087,
+      "n": 6112,
       "slug": "ai"
     },
     {
       "label": "đầu tư",
-      "n": 1085,
+      "n": 1087,
       "slug": "dau-tu"
     },
     {
       "label": "luật",
-      "n": 942,
+      "n": 946,
       "slug": "luat"
     },
     {
       "label": "doanh nghiệp",
-      "n": 811,
+      "n": 812,
       "slug": "doanh-nghiep"
     },
     {
       "label": "dữ liệu",
-      "n": 751,
+      "n": 754,
       "slug": "du-lieu"
     },
     {
@@ -1421,37 +1426,37 @@
     },
     {
       "label": "chính phủ",
-      "n": 689,
+      "n": 690,
       "slug": "chinh-phu"
     },
     {
       "label": "chip",
-      "n": 669,
+      "n": 675,
       "slug": "chip"
     },
     {
       "label": "thuế",
-      "n": 561,
+      "n": 563,
       "slug": "thue"
     },
     {
       "label": "quốc hội",
-      "n": 551,
+      "n": 555,
       "slug": "quoc-hoi"
     },
     {
       "label": "ngân hàng",
-      "n": 509,
+      "n": 510,
       "slug": "ngan-hang"
     },
     {
       "label": "đảng",
-      "n": 454,
+      "n": 460,
       "slug": "dang"
     },
     {
       "label": "xuất khẩu",
-      "n": 430,
+      "n": 433,
       "slug": "xuat-khau"
     },
     {
@@ -1461,12 +1466,12 @@
     },
     {
       "label": "chính sách",
-      "n": 401,
+      "n": 402,
       "slug": "chinh-sach"
     },
     {
       "label": "chiến tranh",
-      "n": 362,
+      "n": 363,
       "slug": "chien-tranh"
     },
     {
@@ -1481,7 +1486,7 @@
     },
     {
       "label": "năng lượng",
-      "n": 309,
+      "n": 311,
       "slug": "nang-luong"
     },
     {
@@ -1501,7 +1506,7 @@
     },
     {
       "label": "trừng phạt",
-      "n": 189,
+      "n": 191,
       "slug": "trung-phat"
     },
     {
@@ -1516,7 +1521,7 @@
     },
     {
       "label": "nhập khẩu",
-      "n": 175,
+      "n": 176,
       "slug": "nhap-khau"
     },
     {
@@ -1571,7 +1576,7 @@
     },
     {
       "label": "xe điện",
-      "n": 49,
+      "n": 50,
       "slug": "xe-dien"
     },
     {
@@ -1830,7 +1835,7 @@
       "slug": "xay-dung-dang"
     }
   ],
-  "generated_at": "2026-12-19T23:59:59+07:00",
+  "generated_at": "2026-12-20T23:59:59+07:00",
   "kdf_iterations": 250000,
   "months": [
     "2025-08",
@@ -3475,6 +3480,25 @@
   "salt": "50dXbU+UEP6nLFPfl4/GpQ==",
   "site": "Kho tin",
   "substack": [
+    "2938",
+    "2943",
+    "2939",
+    "2949",
+    "2934",
+    "2935",
+    "2950",
+    "2944",
+    "2940",
+    "2952",
+    "2947",
+    "2951",
+    "2941",
+    "2945",
+    "2946",
+    "2937",
+    "2933",
+    "2948",
+    "2942",
     "2914",
     "2930",
     "2932",
