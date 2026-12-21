@@ -1395,18 +1395,18 @@
     {
       "d": "2026-12-21",
       "months": "2026-12",
-      "n": 101
+      "n": 112
     }
   ],
   "entities": [
     {
       "label": "AI",
-      "n": 6177,
+      "n": 6181,
       "slug": "ai"
     },
     {
       "label": "đầu tư",
-      "n": 1096,
+      "n": 1098,
       "slug": "dau-tu"
     },
     {
@@ -1416,7 +1416,7 @@
     },
     {
       "label": "doanh nghiệp",
-      "n": 822,
+      "n": 824,
       "slug": "doanh-nghiep"
     },
     {
@@ -1436,12 +1436,12 @@
     },
     {
       "label": "chip",
-      "n": 681,
+      "n": 682,
       "slug": "chip"
     },
     {
       "label": "thuế",
-      "n": 569,
+      "n": 570,
       "slug": "thue"
     },
     {
@@ -1491,17 +1491,17 @@
     },
     {
       "label": "năng lượng",
-      "n": 315,
+      "n": 316,
       "slug": "nang-luong"
     },
     {
       "label": "trí tuệ nhân tạo",
-      "n": 292,
+      "n": 293,
       "slug": "tri-tue-nhan-tao"
     },
     {
       "label": "xung đột",
-      "n": 281,
+      "n": 280,
       "slug": "xung-dot"
     },
     {
@@ -1536,12 +1536,12 @@
     },
     {
       "label": "bán dẫn",
-      "n": 157,
+      "n": 158,
       "slug": "ban-dan"
     },
     {
       "label": "thuế quan",
-      "n": 149,
+      "n": 150,
       "slug": "thue-quan"
     },
     {
@@ -1551,7 +1551,7 @@
     },
     {
       "label": "startup",
-      "n": 100,
+      "n": 101,
       "slug": "startup"
     },
     {
@@ -3512,9 +3512,10 @@
     13101,
     13093,
     13089,
-    13102,
+    13094,
+    13104,
     13097,
-    13094
+    13102
   ],
   "salt": "50dXbU+UEP6nLFPfl4/GpQ==",
   "site": "Kho tin",
