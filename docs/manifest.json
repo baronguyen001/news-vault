@@ -1395,18 +1395,18 @@
     {
       "d": "2026-12-21",
       "months": "2026-12",
-      "n": 86
+      "n": 101
     }
   ],
   "entities": [
     {
       "label": "AI",
-      "n": 6167,
+      "n": 6177,
       "slug": "ai"
     },
     {
       "label": "đầu tư",
-      "n": 1094,
+      "n": 1096,
       "slug": "dau-tu"
     },
     {
@@ -1416,22 +1416,22 @@
     },
     {
       "label": "doanh nghiệp",
-      "n": 819,
+      "n": 822,
       "slug": "doanh-nghiep"
     },
     {
       "label": "dữ liệu",
-      "n": 764,
+      "n": 766,
       "slug": "du-lieu"
     },
     {
       "label": "công nghệ",
-      "n": 713,
+      "n": 716,
       "slug": "cong-nghe"
     },
     {
       "label": "chính phủ",
-      "n": 696,
+      "n": 697,
       "slug": "chinh-phu"
     },
     {
@@ -1451,7 +1451,7 @@
     },
     {
       "label": "ngân hàng",
-      "n": 512,
+      "n": 513,
       "slug": "ngan-hang"
     },
     {
@@ -1466,12 +1466,12 @@
     },
     {
       "label": "lãi suất",
-      "n": 419,
+      "n": 420,
       "slug": "lai-suat"
     },
     {
       "label": "chính sách",
-      "n": 403,
+      "n": 404,
       "slug": "chinh-sach"
     },
     {
@@ -1481,17 +1481,17 @@
     },
     {
       "label": "lạm phát",
-      "n": 326,
+      "n": 328,
       "slug": "lam-phat"
     },
     {
       "label": "trung ương",
-      "n": 324,
+      "n": 325,
       "slug": "trung-uong"
     },
     {
       "label": "năng lượng",
-      "n": 313,
+      "n": 315,
       "slug": "nang-luong"
     },
     {
@@ -1501,7 +1501,7 @@
     },
     {
       "label": "xung đột",
-      "n": 280,
+      "n": 281,
       "slug": "xung-dot"
     },
     {
@@ -1521,7 +1521,7 @@
     },
     {
       "label": "nhập khẩu",
-      "n": 178,
+      "n": 179,
       "slug": "nhap-khau"
     },
     {
@@ -3499,7 +3499,22 @@
     13000,
     13002,
     13006,
-    12999
+    12999,
+    13098,
+    13095,
+    13090,
+    13092,
+    13091,
+    13100,
+    13096,
+    13099,
+    13088,
+    13101,
+    13093,
+    13089,
+    13102,
+    13097,
+    13094
   ],
   "salt": "50dXbU+UEP6nLFPfl4/GpQ==",
   "site": "Kho tin",
