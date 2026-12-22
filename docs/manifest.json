@@ -1400,53 +1400,53 @@
     {
       "d": "2026-12-22",
       "months": "2026-12",
-      "n": 90
+      "n": 108
     }
   ],
   "entities": [
     {
       "label": "AI",
-      "n": 6213,
+      "n": 6227,
       "slug": "ai"
     },
     {
       "label": "đầu tư",
-      "n": 1105,
+      "n": 1108,
       "slug": "dau-tu"
     },
     {
       "label": "luật",
-      "n": 954,
+      "n": 955,
       "slug": "luat"
     },
     {
       "label": "doanh nghiệp",
-      "n": 827,
+      "n": 829,
       "slug": "doanh-nghiep"
     },
     {
       "label": "dữ liệu",
-      "n": 766,
+      "n": 768,
       "slug": "du-lieu"
     },
     {
       "label": "công nghệ",
-      "n": 717,
+      "n": 718,
       "slug": "cong-nghe"
     },
     {
       "label": "chính phủ",
-      "n": 704,
+      "n": 706,
       "slug": "chinh-phu"
     },
     {
       "label": "chip",
-      "n": 685,
+      "n": 686,
       "slug": "chip"
     },
     {
       "label": "thuế",
-      "n": 575,
+      "n": 576,
       "slug": "thue"
     },
     {
@@ -1461,12 +1461,12 @@
     },
     {
       "label": "đảng",
-      "n": 469,
+      "n": 470,
       "slug": "dang"
     },
     {
       "label": "xuất khẩu",
-      "n": 441,
+      "n": 442,
       "slug": "xuat-khau"
     },
     {
@@ -1476,12 +1476,12 @@
     },
     {
       "label": "chính sách",
-      "n": 404,
+      "n": 405,
       "slug": "chinh-sach"
     },
     {
       "label": "chiến tranh",
-      "n": 366,
+      "n": 367,
       "slug": "chien-tranh"
     },
     {
@@ -1496,7 +1496,7 @@
     },
     {
       "label": "năng lượng",
-      "n": 319,
+      "n": 320,
       "slug": "nang-luong"
     },
     {
@@ -1526,7 +1526,7 @@
     },
     {
       "label": "nhập khẩu",
-      "n": 182,
+      "n": 183,
       "slug": "nhap-khau"
     },
     {
@@ -1561,7 +1561,7 @@
     },
     {
       "label": "cải cách",
-      "n": 94,
+      "n": 95,
       "slug": "cai-cach"
     },
     {
@@ -3520,7 +3520,25 @@
     13094,
     13104,
     13097,
-    13102
+    13102,
+    13176,
+    13191,
+    13182,
+    13189,
+    13178,
+    13192,
+    13190,
+    13177,
+    13180,
+    13184,
+    13181,
+    13185,
+    13188,
+    13187,
+    13179,
+    13183,
+    13193,
+    13186
   ],
   "salt": "50dXbU+UEP6nLFPfl4/GpQ==",
   "site": "Kho tin",
