@@ -41,7 +41,7 @@ def render_page(
     template = environment().get_template("page.html.j2")
     config_json = json.dumps(dict(config), ensure_ascii=False)
     config_json = config_json.replace("</", "<\\/")
-    return template.render(
+    html = template.render(
         kind=kind,
         base=base,
         title=title,
@@ -49,6 +49,17 @@ def render_page(
         config_json=Markup(config_json),
         meta=meta,
     )
+    if kind == "home":
+        # iOS ignores the SVG favicon for "Add to Home Screen". Added here, not in base.html.j2:
+        # any template edit changes the shell digest and rewrites the whole encrypted archive.
+        # Other pages get the icon from manifest.webmanifest.
+        html = html.replace(
+            '<link rel="manifest"',
+            f'<link rel="apple-touch-icon" sizes="180x180" href="{base}assets/apple-touch-icon.png">\n'
+            '<link rel="manifest"',
+            1,
+        )
+    return html
 
 
 def write_page(path: Path, html: str) -> None:
@@ -77,7 +88,7 @@ def copy_assets(out_dir: Path) -> list[Path]:
     copied: list[Path] = []
     source_root = importlib.resources.files("newsvault") / "assets"
     for item in source_root.iterdir():
-        if item.is_file() and item.suffix in (".js", ".css"):
+        if item.is_file() and item.suffix in (".js", ".css", ".png"):
             dest = assets_dir / item.name
             shutil.copy2(item, dest)
             copied.append(dest)
@@ -101,6 +112,10 @@ def write_static(out_dir: Path, meta: SiteMeta) -> None:
         "background_color": "#ffffff",
         "theme_color": "#0f172a",
         "lang": "vi",
+        "icons": [
+            {"src": f"assets/icon-{size}.png", "sizes": f"{size}x{size}", "type": "image/png"}
+            for size in (192, 512)
+        ],
     }
     write_json(out_dir / "manifest.webmanifest", manifest)
 

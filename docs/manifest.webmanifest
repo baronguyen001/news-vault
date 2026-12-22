@@ -1,6 +1,18 @@
 {
   "background_color": "#ffffff",
   "display": "standalone",
+  "icons": [
+    {
+      "sizes": "192x192",
+      "src": "assets/icon-192.png",
+      "type": "image/png"
+    },
+    {
+      "sizes": "512x512",
+      "src": "assets/icon-512.png",
+      "type": "image/png"
+    }
+  ],
   "lang": "vi",
   "name": "Kho tin",
   "short_name": "Kho tin",
