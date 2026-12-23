@@ -1405,13 +1405,13 @@
     {
       "d": "2026-12-23",
       "months": "2026-12",
-      "n": 96
+      "n": 110
     }
   ],
   "entities": [
     {
       "label": "AI",
-      "n": 6260,
+      "n": 6269,
       "slug": "ai"
     },
     {
@@ -1421,22 +1421,22 @@
     },
     {
       "label": "luật",
-      "n": 959,
+      "n": 960,
       "slug": "luat"
     },
     {
       "label": "doanh nghiệp",
-      "n": 832,
+      "n": 834,
       "slug": "doanh-nghiep"
     },
     {
       "label": "dữ liệu",
-      "n": 772,
+      "n": 774,
       "slug": "du-lieu"
     },
     {
       "label": "công nghệ",
-      "n": 720,
+      "n": 722,
       "slug": "cong-nghe"
     },
     {
@@ -1461,7 +1461,7 @@
     },
     {
       "label": "ngân hàng",
-      "n": 518,
+      "n": 519,
       "slug": "ngan-hang"
     },
     {
@@ -1476,22 +1476,22 @@
     },
     {
       "label": "lãi suất",
-      "n": 421,
+      "n": 423,
       "slug": "lai-suat"
     },
     {
       "label": "chính sách",
-      "n": 405,
+      "n": 406,
       "slug": "chinh-sach"
     },
     {
       "label": "chiến tranh",
-      "n": 367,
+      "n": 369,
       "slug": "chien-tranh"
     },
     {
       "label": "lạm phát",
-      "n": 329,
+      "n": 330,
       "slug": "lam-phat"
     },
     {
@@ -1506,7 +1506,7 @@
     },
     {
       "label": "trí tuệ nhân tạo",
-      "n": 295,
+      "n": 296,
       "slug": "tri-tue-nhan-tao"
     },
     {
@@ -1526,7 +1526,7 @@
     },
     {
       "label": "chứng khoán",
-      "n": 185,
+      "n": 186,
       "slug": "chung-khoan"
     },
     {
@@ -3543,7 +3543,21 @@
     13179,
     13183,
     13193,
-    13186
+    13186,
+    13274,
+    13278,
+    13275,
+    13268,
+    13276,
+    13273,
+    13281,
+    13279,
+    13271,
+    13269,
+    13272,
+    13280,
+    13270,
+    13277
   ],
   "salt": "50dXbU+UEP6nLFPfl4/GpQ==",
   "site": "Kho tin",
