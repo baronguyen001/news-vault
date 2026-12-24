@@ -1410,18 +1410,18 @@
     {
       "d": "2026-12-24",
       "months": "2026-12",
-      "n": 99
+      "n": 119
     }
   ],
   "entities": [
     {
       "label": "AI",
-      "n": 6304,
+      "n": 6319,
       "slug": "ai"
     },
     {
       "label": "đầu tư",
-      "n": 1115,
+      "n": 1117,
       "slug": "dau-tu"
     },
     {
@@ -1431,22 +1431,22 @@
     },
     {
       "label": "doanh nghiệp",
-      "n": 840,
+      "n": 843,
       "slug": "doanh-nghiep"
     },
     {
       "label": "dữ liệu",
-      "n": 777,
+      "n": 778,
       "slug": "du-lieu"
     },
     {
       "label": "công nghệ",
-      "n": 724,
+      "n": 726,
       "slug": "cong-nghe"
     },
     {
       "label": "chính phủ",
-      "n": 719,
+      "n": 720,
       "slug": "chinh-phu"
     },
     {
@@ -1456,7 +1456,7 @@
     },
     {
       "label": "thuế",
-      "n": 582,
+      "n": 584,
       "slug": "thue"
     },
     {
@@ -1466,32 +1466,32 @@
     },
     {
       "label": "ngân hàng",
-      "n": 519,
+      "n": 520,
       "slug": "ngan-hang"
     },
     {
       "label": "đảng",
-      "n": 478,
+      "n": 479,
       "slug": "dang"
     },
     {
       "label": "xuất khẩu",
-      "n": 454,
+      "n": 456,
       "slug": "xuat-khau"
     },
     {
       "label": "lãi suất",
-      "n": 424,
+      "n": 426,
       "slug": "lai-suat"
     },
     {
       "label": "chính sách",
-      "n": 407,
+      "n": 409,
       "slug": "chinh-sach"
     },
     {
       "label": "chiến tranh",
-      "n": 372,
+      "n": 373,
       "slug": "chien-tranh"
     },
     {
@@ -1501,7 +1501,7 @@
     },
     {
       "label": "trung ương",
-      "n": 329,
+      "n": 330,
       "slug": "trung-uong"
     },
     {
@@ -1511,7 +1511,7 @@
     },
     {
       "label": "trí tuệ nhân tạo",
-      "n": 296,
+      "n": 297,
       "slug": "tri-tue-nhan-tao"
     },
     {
@@ -1531,12 +1531,12 @@
     },
     {
       "label": "chứng khoán",
-      "n": 186,
+      "n": 187,
       "slug": "chung-khoan"
     },
     {
       "label": "nhập khẩu",
-      "n": 184,
+      "n": 185,
       "slug": "nhap-khau"
     },
     {
@@ -1556,7 +1556,7 @@
     },
     {
       "label": "thuế quan",
-      "n": 155,
+      "n": 156,
       "slug": "thue-quan"
     },
     {
@@ -1590,14 +1590,14 @@
       "slug": "bat-dong-san"
     },
     {
+      "label": "xe điện",
+      "n": 53,
+      "slug": "xe-dien"
+    },
+    {
       "label": "thông tư",
       "n": 52,
       "slug": "thong-tu"
-    },
-    {
-      "label": "xe điện",
-      "n": 52,
-      "slug": "xe-dien"
     },
     {
       "label": "khởi nghiệp",
@@ -3563,7 +3563,27 @@
     13280,
     13270,
     13277,
-    13282
+    13282,
+    13374,
+    13363,
+    13372,
+    13356,
+    13369,
+    13359,
+    13358,
+    13375,
+    13364,
+    13365,
+    13367,
+    13370,
+    13373,
+    13371,
+    13357,
+    13361,
+    13362,
+    13360,
+    13368,
+    13366
   ],
   "salt": "50dXbU+UEP6nLFPfl4/GpQ==",
   "site": "Kho tin",
