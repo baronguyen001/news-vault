@@ -1415,38 +1415,38 @@
     {
       "d": "2026-12-25",
       "months": "2026-12",
-      "n": 89
+      "n": 100
     }
   ],
   "entities": [
     {
       "label": "AI",
-      "n": 6353,
+      "n": 6359,
       "slug": "ai"
     },
     {
       "label": "đầu tư",
-      "n": 1120,
+      "n": 1121,
       "slug": "dau-tu"
     },
     {
       "label": "luật",
-      "n": 972,
+      "n": 974,
       "slug": "luat"
     },
     {
       "label": "doanh nghiệp",
-      "n": 846,
+      "n": 848,
       "slug": "doanh-nghiep"
     },
     {
       "label": "dữ liệu",
-      "n": 783,
+      "n": 786,
       "slug": "du-lieu"
     },
     {
       "label": "công nghệ",
-      "n": 727,
+      "n": 728,
       "slug": "cong-nghe"
     },
     {
@@ -1456,12 +1456,12 @@
     },
     {
       "label": "chip",
-      "n": 701,
+      "n": 702,
       "slug": "chip"
     },
     {
       "label": "thuế",
-      "n": 588,
+      "n": 589,
       "slug": "thue"
     },
     {
@@ -1481,7 +1481,7 @@
     },
     {
       "label": "xuất khẩu",
-      "n": 458,
+      "n": 459,
       "slug": "xuat-khau"
     },
     {
@@ -1491,7 +1491,7 @@
     },
     {
       "label": "chính sách",
-      "n": 410,
+      "n": 411,
       "slug": "chinh-sach"
     },
     {
@@ -1536,7 +1536,7 @@
     },
     {
       "label": "nhập khẩu",
-      "n": 188,
+      "n": 189,
       "slug": "nhap-khau"
     },
     {
@@ -1561,7 +1561,7 @@
     },
     {
       "label": "thuế quan",
-      "n": 156,
+      "n": 157,
       "slug": "thue-quan"
     },
     {
@@ -3588,7 +3588,18 @@
     13362,
     13360,
     13368,
-    13366
+    13366,
+    13451,
+    13452,
+    13449,
+    13453,
+    13443,
+    13448,
+    13446,
+    13445,
+    13450,
+    13447,
+    13444
   ],
   "salt": "50dXbU+UEP6nLFPfl4/GpQ==",
   "site": "Kho tin",
