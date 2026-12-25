@@ -3,17 +3,24 @@
   "home_page_url": "https://baronguyen001.github.io/news-vault",
   "items": [
     {
+      "date_published": "2026-12-25T00:00:00+07:00",
+      "id": "urn:news-vault:day:2026-12-25",
+      "summary": "Chính trị/Chính sách 21 · Kinh tế/Tài chính 13 · Xung đột/Chiến tranh 12 · Công nghệ/AI 11 · Pháp luật/Nghị định 5 · Chứng khoán 2 · Crypto 2 · Văn hóa/Xã hội 1",
+      "title": "25/12/2026 — 89 tin",
+      "url": "https://baronguyen001.github.io/news-vault/d/2026-12-25/"
+    },
+    {
       "date_published": "2026-12-24T00:00:00+07:00",
       "id": "urn:news-vault:day:2026-12-24",
       "summary": "Chính trị/Chính sách 25 · Công nghệ/AI 20 · Kinh tế/Tài chính 17 · Xung đột/Chiến tranh 15 · Crypto 5 · Văn hóa/Xã hội 4 · Chứng khoán 3 · Pháp luật/Nghị định 3 · Khác 1",
-      "title": "24/12/2026 — 214 tin",
+      "title": "24/12/2026 — 246 tin",
       "url": "https://baronguyen001.github.io/news-vault/d/2026-12-24/"
     },
     {
       "date_published": "2026-12-23T00:00:00+07:00",
       "id": "urn:news-vault:day:2026-12-23",
       "summary": "Chính trị/Chính sách 25 · Công nghệ/AI 21 · Kinh tế/Tài chính 21 · Xung đột/Chiến tranh 10 · Pháp luật/Nghị định 5 · Chứng khoán 2 · Khác 2 · Crypto 1",
-      "title": "23/12/2026 — 147 tin",
+      "title": "23/12/2026 — 148 tin",
       "url": "https://baronguyen001.github.io/news-vault/d/2026-12-23/"
     },
     {
@@ -414,13 +421,6 @@
       "summary": "Chính trị/Chính sách 21 · Công nghệ/AI 20 · Kinh tế/Tài chính 17 · Xung đột/Chiến tranh 16 · Chứng khoán 6 · Crypto 3 · Pháp luật/Nghị định 2",
       "title": "27/10/2026 — 180 tin",
       "url": "https://baronguyen001.github.io/news-vault/d/2026-10-27/"
-    },
-    {
-      "date_published": "2026-10-26T00:00:00+07:00",
-      "id": "urn:news-vault:day:2026-10-26",
-      "summary": "Xung đột/Chiến tranh 25 · Công nghệ/AI 21 · Kinh tế/Tài chính 20 · Chính trị/Chính sách 15 · Pháp luật/Nghị định 13 · Chứng khoán 8 · Văn hóa/Xã hội 1",
-      "title": "26/10/2026 — 179 tin",
-      "url": "https://baronguyen001.github.io/news-vault/d/2026-10-26/"
     }
   ],
   "title": "Kho tin",
