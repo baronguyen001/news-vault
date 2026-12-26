@@ -1420,13 +1420,13 @@
     {
       "d": "2026-12-26",
       "months": "2026-12",
-      "n": 100
+      "n": 108
     }
   ],
   "entities": [
     {
       "label": "AI",
-      "n": 6399,
+      "n": 6405,
       "slug": "ai"
     },
     {
@@ -1441,12 +1441,12 @@
     },
     {
       "label": "doanh nghiệp",
-      "n": 852,
+      "n": 854,
       "slug": "doanh-nghiep"
     },
     {
       "label": "dữ liệu",
-      "n": 792,
+      "n": 793,
       "slug": "du-lieu"
     },
     {
@@ -1456,7 +1456,7 @@
     },
     {
       "label": "chính phủ",
-      "n": 727,
+      "n": 728,
       "slug": "chinh-phu"
     },
     {
@@ -1466,7 +1466,7 @@
     },
     {
       "label": "thuế",
-      "n": 593,
+      "n": 594,
       "slug": "thue"
     },
     {
@@ -1496,7 +1496,7 @@
     },
     {
       "label": "chính sách",
-      "n": 412,
+      "n": 413,
       "slug": "chinh-sach"
     },
     {
@@ -1516,12 +1516,12 @@
     },
     {
       "label": "năng lượng",
-      "n": 329,
+      "n": 330,
       "slug": "nang-luong"
     },
     {
       "label": "trí tuệ nhân tạo",
-      "n": 301,
+      "n": 302,
       "slug": "tri-tue-nhan-tao"
     },
     {
@@ -1566,7 +1566,7 @@
     },
     {
       "label": "thuế quan",
-      "n": 157,
+      "n": 158,
       "slug": "thue-quan"
     },
     {
@@ -3604,7 +3604,15 @@
     13445,
     13450,
     13447,
-    13444
+    13444,
+    13534,
+    13535,
+    13537,
+    13538,
+    13532,
+    13533,
+    13539,
+    13536
   ],
   "salt": "50dXbU+UEP6nLFPfl4/GpQ==",
   "site": "Kho tin",
