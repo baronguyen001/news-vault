@@ -1420,7 +1420,7 @@
     {
       "d": "2026-12-26",
       "months": "2026-12",
-      "n": 108
+      "n": 115
     }
   ],
   "entities": [
@@ -1431,7 +1431,7 @@
     },
     {
       "label": "đầu tư",
-      "n": 1123,
+      "n": 1124,
       "slug": "dau-tu"
     },
     {
@@ -1510,14 +1510,14 @@
       "slug": "trung-uong"
     },
     {
+      "label": "năng lượng",
+      "n": 331,
+      "slug": "nang-luong"
+    },
+    {
       "label": "lạm phát",
       "n": 330,
       "slug": "lam-phat"
-    },
-    {
-      "label": "năng lượng",
-      "n": 330,
-      "slug": "nang-luong"
     },
     {
       "label": "trí tuệ nhân tạo",
