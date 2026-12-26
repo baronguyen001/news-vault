@@ -103,9 +103,13 @@ class BuildReport:
     index_shards: int = 0
     videos_included: int = 0
     curated_pages: int = 0
+    curated_included: int = 0
+    curated_new: int = 0
     reports_included: int = 0
     posts_included: int = 0
     substack_pages: int = 0
+    substack_included: int = 0
+    substack_new: int = 0
     indie_included: int = 0
     facebook_included: int = 0
     brief_source: dict[str, str] = field(default_factory=dict)
@@ -118,8 +122,9 @@ class BuildReport:
             f"{len(self.days_built)} ngày dựng, {len(self.days_skipped)} bỏ qua (không đổi), "
             f"{self.entity_pages} trang thực thể, {self.week_pages} trang tuần, "
             f"{self.index_shards} shard tìm kiếm, {self.videos_included} video, "
-            f"{self.curated_pages} bài phân tích sâu, {self.reports_included} báo cáo, "
-            f"{self.posts_included} bài X, {self.substack_pages} bài Substack, "
+            f"{self.curated_included} bài phân tích sâu (+{self.curated_new} mới), "
+            f"{self.reports_included} báo cáo, {self.posts_included} bài X, "
+            f"{self.substack_included} bài Substack (+{self.substack_new} mới), "
             f"{self.indie_included} bài indie, {self.facebook_included} bài Facebook"
         )
         # Brief tụt xuống bản fallback (xếp theo điểm, không qua LLM) là một sự cố CHẤT
@@ -915,6 +920,11 @@ def build_site(options: BuildOptions) -> BuildReport:
         report.entity_pages = _write_entity_pages(
             out_dir, entity_index, loaded, options, meta, salt, state, fresh
         )
+        # `*_pages` đếm trang vừa ghi (0 khi không đổi), không dùng làm số bài trong báo cáo.
+        report.curated_included = len(curated_items)
+        report.curated_new = sum(f"curated:{item.id}" not in state for item in curated_items)
+        report.substack_included = len(substack_items)
+        report.substack_new = sum(f"substack:{item.id}" not in state for item in substack_items)
         report.curated_pages = _write_curated_pages(
             out_dir, curated_items, options, meta, salt, state, fresh
         )

@@ -14,6 +14,7 @@ import pytest
 
 from newsvault import build
 from tests.make_fixture import build as make_fixture
+from tests.test_substack import _make_db as make_substack_db
 
 PAYLOAD: dict[str, object] = {"day": "2026-08-06", "articles": [{"t": "x"}]}
 
@@ -140,6 +141,25 @@ def test_second_build_skips_everything_then_a_template_edit_rebuilds_it(
     )
 
 
+def test_summary_reports_substack_total_even_when_nothing_is_rewritten(tmp_path: Path) -> None:
+    """07/12/2026: dòng tổng kết in số trang vừa ghi, nên các lượt 15:00/17:30/21:15 báo
+    "0 bài Substack" dù kho đang có bài và job thu thập vẫn chạy tốt."""
+    db = tmp_path / "sample.db"
+    make_fixture(db)
+    essays = make_substack_db(tmp_path, rows=({}, {}))
+    options = build.BuildOptions(
+        db_path=db,
+        out_dir=tmp_path / "site",
+        password="test-password",
+        backfill=True,
+        use_brief=False,
+        substack_db_path=essays,
+    )
+
+    assert "2 bài Substack (+2 mới)" in build.build_site(options).summary()
+    assert "2 bài Substack (+0 mới)" in build.build_site(options).summary()
+
+
 def test_summary_flags_days_whose_brief_fell_back() -> None:
     """Brief tụt xuống fallback là sự cố CHẤT LƯỢNG, không phải lỗi build — trước đây
     `brief_source` được ghi lại nhưng không in ra đâu nên dòng tổng kết vẫn đẹp."""
@@ -184,6 +204,6 @@ def test_summary_without_issues_keeps_its_exact_previous_text() -> None:
 
     assert BuildReport().summary() == (
         "0 ngày dựng, 0 bỏ qua (không đổi), 0 trang thực thể, 0 trang tuần, "
-        "0 shard tìm kiếm, 0 video, 0 bài phân tích sâu, 0 báo cáo, "
-        "0 bài X, 0 bài Substack, 0 bài indie, 0 bài Facebook"
+        "0 shard tìm kiếm, 0 video, 0 bài phân tích sâu (+0 mới), 0 báo cáo, "
+        "0 bài X, 0 bài Substack (+0 mới), 0 bài indie, 0 bài Facebook"
     )

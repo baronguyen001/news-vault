@@ -127,6 +127,34 @@ function Send-Telegram([string]$text) {
         Write-Log ("TELEGRAM (dry-run):`n{0}" -f $text)
         return
     }
+    # Shared notification group (E:\tg-notify). Any miss or failure falls through to the old bot.
+    $routed = $false
+    $textFile = $null
+    try {
+        $cli = $env:TGNOTIFY_CLI
+        if (-not $cli) { $cli = "E:\tg-notify\tgnotify.py" }
+        if (Test-Path $cli) {
+            $ErrorActionPreference = "Continue"
+            $py = $python
+            if (-not $py) { $py = "python" }
+            & $py $cli is-enabled news-vault | Out-Null
+            if ($LASTEXITCODE -eq 0) {
+                $textFile = [IO.Path]::GetTempFileName()
+                Set-Content -Path $textFile -Value $text -Encoding utf8
+                & $py $cli send news-vault --text-file $textFile | Out-Null
+                $routed = ($LASTEXITCODE -eq 0)
+                if (-not $routed) { Write-Log "telegram: nhom chung loi, dung bot cu" }
+            }
+        }
+    }
+    catch {
+        Write-Log ("telegram: nhom chung loi, dung bot cu - {0}" -f $_.Exception.Message)
+    }
+    finally {
+        $ErrorActionPreference = "Stop"
+        if ($textFile) { Remove-Item $textFile -ErrorAction SilentlyContinue }
+    }
+    if ($routed) { Write-Log "telegram: da gui"; return }
     if (-not $tgToken -or -not $tgChat) {
         Write-Log "telegram: chua cau hinh, bo qua"
         return
