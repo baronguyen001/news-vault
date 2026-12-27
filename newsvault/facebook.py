@@ -1,5 +1,7 @@
 """Read layer for the optional :mod:`facebook_digest` ``feed_posts`` table.
 
+The table holds Facebook and Threads posts; :func:`split_threads` separates them by host.
+
 The sibling scraper owns this SQLite database.  News-vault only reads completed,
 newsworthy summaries from it, so a missing database or table leaves the archive usable.
 """
@@ -10,6 +12,7 @@ import datetime
 import sqlite3
 from collections.abc import Iterator, Sequence
 from dataclasses import dataclass
+from urllib.parse import urlsplit
 
 from .curated import curated_blocks
 from .publish_quality import publishable_text
@@ -23,6 +26,7 @@ __all__ = [
     "group_by_day",
     "has_table",
     "load_all",
+    "split_threads",
 ]
 
 TABLE = "feed_posts"
@@ -73,6 +77,25 @@ def group_by_day(posts: Sequence[FacebookPost]) -> dict[str, list[FacebookPost]]
     for post in posts:
         grouped.setdefault(post.day, []).append(post)
     return grouped
+
+
+def split_threads(
+    posts: Sequence[FacebookPost],
+) -> tuple[list[FacebookPost], list[FacebookPost]]:
+    """Return ``(facebook, threads)``, each keeping the input order."""
+    facebook: list[FacebookPost] = []
+    threads: list[FacebookPost] = []
+    for post in posts:
+        (threads if _is_threads(post.url) else facebook).append(post)
+    return facebook, threads
+
+
+def _is_threads(url: str) -> bool:
+    try:
+        host = (urlsplit(url).hostname or "").removeprefix("www.")
+    except ValueError:
+        return False
+    return host in {"threads.com", "threads.net"}
 
 
 def _optional_column(conn: sqlite3.Connection, candidates: tuple[str, ...]) -> str:

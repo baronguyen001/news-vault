@@ -209,3 +209,34 @@ def test_no_facebook_database_configured_still_builds_unchanged(tmp_path: Path) 
 
     assert report.facebook_included == 0
     assert _decrypt(out, "2026-08-04")["facebook"] == []
+
+
+def test_threads_posts_get_their_own_section_and_page(tmp_path: Path) -> None:
+    db = tmp_path / "sample.db"
+    make_fixture(db)
+    day = "2026-08-04"
+    out = tmp_path / "site"
+    facebook_db = _make_facebook_db(tmp_path / "facebook_digest.db", day)
+    conn = sqlite3.connect(facebook_db)
+    conn.execute(
+        "UPDATE feed_posts SET post_url = 'https://www.threads.com/@an/post/X1', "
+        "summary_text = 'Một tin đủ rõ từ Threads.' WHERE id = 2"
+    )
+    conn.commit()
+    conn.close()
+
+    report = _build(out, db, None, facebook_db)
+
+    assert (report.facebook_included, report.threads_included) == (1, 1)
+    data = _decrypt(out, day)
+    assert [post["u"] for post in data["threads"]] == ["https://www.threads.com/@an/post/X1"]
+    assert all("threads.com" not in post["u"] for post in data["facebook"])
+    assert "threadsIndex" in (out / "threads" / "index.html").read_text(encoding="utf-8")
+
+
+def test_day_without_threads_keeps_the_old_payload_shape(tmp_path: Path) -> None:
+    db = tmp_path / "sample.db"
+    make_fixture(db)
+    out = tmp_path / "site"
+    _build(out, db, None, _make_facebook_db(tmp_path / "facebook_digest.db", "2026-08-04"))
+    assert "threads" not in _decrypt(out, "2026-08-04")

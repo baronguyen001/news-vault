@@ -73,3 +73,13 @@ test('Facebook cards use the shared card grid and thumbnail builder', () => {
   assert.equal(thumbs.length, 1);
   assert.equal(thumbs[0].url, 'https://cdn.example.test/post.jpg');
 });
+
+test('Threads cards reuse the renderer with their own label, accent and anchor', () => {
+  const { facebook } = load();
+  const post = { an: 'An', u: 'https://www.threads.com/@an/post/X1', bl: [] };
+  const section = facebook.section([post], 'threads');
+  const item = find(section, '.card--threads');
+  assert.equal(item.id, 't-0');
+  assert.equal(find(section, '.card--facebook'), null);
+  assert.equal(facebook.card(post, 0).id, 'f-0');
+});

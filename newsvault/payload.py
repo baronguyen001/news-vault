@@ -669,14 +669,14 @@ def compact_facebook(post: FacebookPost) -> dict[str, object]:
 
 
 def facebook_index_payload(
-    posts: Sequence[FacebookPost], *, generated_at: str
+    posts: Sequence[FacebookPost], *, generated_at: str, kind: str = "facebookIndex"
 ) -> dict[str, object]:
-    """Payload for the one combined Facebook listing, newest post first."""
+    """Payload for one combined Facebook or Threads listing, newest post first."""
     ordered = sorted(posts, key=lambda post: (post.day, post.published_iso, post.id), reverse=True)
     return _sorted(
         {
             "v": 1,
-            "kind": "facebookIndex",
+            "kind": kind,
             "generated_at": generated_at,
             "total": len(ordered),
             "items": [compact_facebook(post) for post in ordered],
@@ -684,24 +684,26 @@ def facebook_index_payload(
     )
 
 
-def facebook_index_items(posts: Sequence[FacebookPost]) -> list[dict[str, object]]:
+def facebook_index_items(
+    posts: Sequence[FacebookPost], *, threads: bool = False
+) -> list[dict[str, object]]:
     """Search-index entries, including the raw scrape for recall without displaying it."""
     out: list[dict[str, object]] = []
     for index, post in enumerate(posts):
         body = " ".join(run for block in post.blocks for run, _ in block.runs)
         searchable = fold(f"{post.author_name} {post.category} {body} {post.text}".strip())
-        topic, score = _metadata_or(post, topic=post.category or "Facebook", score=0)
+        topic, score = _metadata_or(post, topic=post.category or ("Threads" if threads else "Facebook"), score=0)
         out.append(
             _sorted(
                 {
                     "d": post.day,
                     "i": index,
-                    "k": "f",
+                    "k": "t" if threads else "f",
                     "t": body,
                     "f": searchable,
                     "sn": _search_snippet(body),
                     "s": post.author_name,
-                    "sk": "facebook",
+                    "sk": "threads" if threads else "facebook",
                     "tr": "free",
                     "tp": topic,
                     "im": "",
@@ -733,6 +735,7 @@ def day_payload(
     substack: Sequence[Essay] = (),
     indie: Sequence[IndiePost] = (),
     facebook: Sequence[FacebookPost] = (),
+    threads: Sequence[FacebookPost] = (),
 ) -> dict[str, object]:
     """Build the encrypted JSON payload for a single day page."""
     compact = [compact_article(a, i, entities=entity_map) for i, a in enumerate(articles)]
@@ -785,6 +788,9 @@ def day_payload(
             "substack": [substack_teaser(item) for item in substack],
             "indie": [compact_indie(post) for post in indie],
             "facebook": [compact_facebook(post) for post in facebook],
+            # Only present when there are posts, so older days keep their digest and are
+            # not re-encrypted just because this section was added.
+            **({"threads": [compact_facebook(post) for post in threads]} if threads else {}),
         }
     )
 

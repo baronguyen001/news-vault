@@ -112,6 +112,7 @@ class BuildReport:
     substack_new: int = 0
     indie_included: int = 0
     facebook_included: int = 0
+    threads_included: int = 0
     brief_source: dict[str, str] = field(default_factory=dict)
     provider_issues: list[str] = field(default_factory=list)
     bytes_written: int = 0
@@ -125,7 +126,8 @@ class BuildReport:
             f"{self.curated_included} bài phân tích sâu (+{self.curated_new} mới), "
             f"{self.reports_included} báo cáo, {self.posts_included} bài X, "
             f"{self.substack_included} bài Substack (+{self.substack_new} mới), "
-            f"{self.indie_included} bài indie, {self.facebook_included} bài Facebook"
+            f"{self.indie_included} bài indie, {self.facebook_included} bài Facebook, "
+            f"{self.threads_included} bài Threads"
         )
         # Brief tụt xuống bản fallback (xếp theo điểm, không qua LLM) là một sự cố CHẤT
         # LƯỢNG chứ không phải lỗi build — trước đây `brief_source` được ghi lại nhưng
@@ -732,8 +734,9 @@ def build_site(options: BuildOptions) -> BuildReport:
     substack_by_day = substack_db.group_by_day(substack_items)
     indie_items = _load_indie(options)
     indie_by_day = indie_db.group_by_day(indie_items)
-    facebook_items = _load_facebook(options)
+    facebook_items, threads_items = facebook_db.split_threads(_load_facebook(options))
     facebook_by_day = facebook_db.group_by_day(facebook_items)
+    threads_by_day = facebook_db.group_by_day(threads_items)
 
     conn = db.connect(options.db_path)
     try:
@@ -745,7 +748,8 @@ def build_site(options: BuildOptions) -> BuildReport:
             | set(posts_by_day)
             | set(substack_by_day)
             | set(indie_by_day)
-            | set(facebook_by_day),
+            | set(facebook_by_day)
+            | set(threads_by_day),
         )
         if not target_days:
             logger.warning("nothing to build")
@@ -762,6 +766,7 @@ def build_site(options: BuildOptions) -> BuildReport:
             | set(substack_by_day)
             | set(indie_by_day)
             | set(facebook_by_day)
+            | set(threads_by_day)
         )
         counts = db.counts_by_day(conn)
         for day, day_videos in videos_by_day.items():
@@ -776,6 +781,8 @@ def build_site(options: BuildOptions) -> BuildReport:
             counts[day] = counts.get(day, 0) + len(day_indie)
         for day, day_facebook in facebook_by_day.items():
             counts[day] = counts.get(day, 0) + len(day_facebook)
+        for day, day_threads in threads_by_day.items():
+            counts[day] = counts.get(day, 0) + len(day_threads)
 
         # One wide load covers the built days plus the baseline window behind them.
         history_start = _shift(min(target_days), -HISTORY_DAYS)
@@ -806,6 +813,7 @@ def build_site(options: BuildOptions) -> BuildReport:
             day_substack = substack_by_day.get(day, [])
             day_indie = indie_by_day.get(day, [])
             day_facebook = facebook_by_day.get(day, [])
+            day_threads = threads_by_day.get(day, [])
             if (
                 not articles
                 and not day_videos
@@ -814,6 +822,7 @@ def build_site(options: BuildOptions) -> BuildReport:
                 and not day_substack
                 and not day_indie
                 and not day_facebook
+                and not day_threads
             ):
                 continue
 
@@ -849,6 +858,7 @@ def build_site(options: BuildOptions) -> BuildReport:
                 substack=day_substack,
                 indie=day_indie,
                 facebook=day_facebook,
+                threads=day_threads,
             )
 
             key = f"day:{day}"
@@ -857,6 +867,7 @@ def build_site(options: BuildOptions) -> BuildReport:
             report.posts_included += len(day_posts)
             report.indie_included += len(day_indie)
             report.facebook_included += len(day_facebook)
+            report.threads_included += len(day_threads)
             month_items = index_by_month.setdefault(day[:7], [])
             month_items.extend(payload.index_items(day, articles))
             month_items.extend(payload.video_index_items(day_videos))
@@ -865,6 +876,7 @@ def build_site(options: BuildOptions) -> BuildReport:
             month_items.extend(payload.substack_index_items(day_substack))
             month_items.extend(payload.indie_index_items(day_indie))
             month_items.extend(payload.facebook_index_items(day_facebook))
+            month_items.extend(payload.facebook_index_items(day_threads, threads=True))
             weeks.setdefault(_iso_week(day)[0], []).append(day)
 
             if state.get(key) == fresh[key] and (out_dir / "d" / day / "data.enc").exists():
@@ -934,6 +946,9 @@ def build_site(options: BuildOptions) -> BuildReport:
         )
         _write_indie_index(out_dir, indie_items, options, meta, salt, state, fresh)
         _write_facebook_index(out_dir, facebook_items, options, meta, salt, state, fresh)
+        _write_facebook_index(
+            out_dir, threads_items, options, meta, salt, state, fresh, name="threads"
+        )
         _write_video_library(
             out_dir,
             library_videos,
@@ -953,6 +968,7 @@ def build_site(options: BuildOptions) -> BuildReport:
             reports_total=len(reports),
             substack_total=len(substack_items),
             facebook_total=len(facebook_items),
+            threads_total=len(threads_items),
         )
         # Cùng một biểu thức `_write_root_files` dùng để dựng `manifest.json`. Trang tìm
         # kiếm phải thấy ĐÚNG danh sách tháng đó, vì nó nạp mảnh chỉ mục theo tên tháng.
@@ -1540,17 +1556,20 @@ def _write_facebook_index(
     salt: bytes,
     state: Mapping[str, str],
     fresh: dict[str, str],
+    *,
+    name: str = "facebook",
 ) -> None:
-    """Write the standalone Facebook listing: one page, never a page per post."""
+    """Write the Facebook or Threads listing: one page, never a page per post."""
+    kind = f"{name}Index"
     newest = max((post.day for post in posts), default=_today())
-    data = payload.facebook_index_payload(posts, generated_at=_day_anchor(newest))
-    key = "facebook:index"
+    data = payload.facebook_index_payload(posts, generated_at=_day_anchor(newest), kind=kind)
+    key = f"{name}:index"
     fresh[key] = _digest(data, with_shell=True)
-    target = out_dir / "facebook"
+    target = out_dir / name
     if state.get(key) == fresh[key] and (target / "data.enc").exists():
         return
     config = {
-        "kind": "facebookIndex",
+        "kind": kind,
         "base": "../",
         "version": __version__,
         "kdfIterations": crypto.DEFAULT_ITERATIONS,
@@ -1563,9 +1582,9 @@ def _write_facebook_index(
     render.write_page(
         target / "index.html",
         render.render_page(
-            kind="facebookIndex",
+            kind=kind,
             base="../",
-            title=f"Facebook — {options.site}",
+            title=f"{name.capitalize()} — {options.site}",
             config=config,
             meta=meta,
         ),
@@ -1628,6 +1647,7 @@ def _write_home(
     reports_total: int = 0,
     substack_total: int = 0,
     facebook_total: int = 0,
+    threads_total: int = 0,
 ) -> None:
     """Write the landing page. Its calendar reads from the plain manifest."""
     latest = all_days[-1] if all_days else ""
@@ -1648,6 +1668,7 @@ def _write_home(
         "reportsTotal": reports_total,
         "substackTotal": substack_total,
         "facebookTotal": facebook_total,
+        "threadsTotal": threads_total,
     }
     render.write_page(
         out_dir / "index.html",

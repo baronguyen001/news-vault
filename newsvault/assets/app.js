@@ -25,6 +25,7 @@
     substackTitle: "Từ Substack",
     indieTitle: "Indie Hacker",
     facebookTitle: "Facebook",
+    threadsTitle: "Threads",
     hideShorts: (n) => `Ẩn ${n} Short`,
     showShorts: (n) => `Hiện ${n} Short`,
     categoriesTitle: "Chuyên mục",
@@ -33,6 +34,7 @@
     overviewVideo: (n) => (n === 1 ? "1 video" : `${n} video`),
     overviewIndie: (n) => (n === 1 ? "1 bài Indie Hacker" : `${n} bài Indie Hacker`),
     overviewFacebook: (n) => (n === 1 ? "1 bài Facebook" : `${n} bài Facebook`),
+    overviewThreads: (n) => (n === 1 ? "1 bài Threads" : `${n} bài Threads`),
     trendingTitle: "Xu hướng",
     blindspotsTitle: "Góc chưa phủ",
     searchPlaceholder: "Tìm kiếm…",
@@ -497,7 +499,8 @@
     else if (config.kind === "substack") renderSubstackArticle();
     else if (config.kind === "videoIndex") renderVideoIndex();
     else if (config.kind === "indieIndex") renderIndieIndex();
-    else if (config.kind === "facebookIndex") renderFacebookIndex();
+    else if (config.kind === "facebookIndex") renderFacebookIndex("facebook");
+    else if (config.kind === "threadsIndex") renderFacebookIndex("threads");
     else if (config.kind === "search") renderSearchPage();
     wireUser();
     applyHash();
@@ -582,7 +585,8 @@
     renderSubstack(app);
     renderPosts(app);
     renderIndie(app);
-    renderFacebook(app);
+    renderFacebook(app, "facebook", T.facebookTitle);
+    renderFacebook(app, "threads", T.threadsTitle);
     renderVideos(app);
     // Indie and Facebook intentionally reuse card classes for shared styling; use these ids for day results.
     const wrap = make("div", "cards-wrap", app);
@@ -626,6 +630,7 @@
     mountSubstackLink(nav);
     mountIndieLink(nav);
     mountFacebookLink(nav);
+    mountThreadsLink(nav);
     mountVideoLibraryLink(nav);
     // Column choice is a desktop affordance; the stylesheet hides it below 1024px.
     if (NV.layout) NV.layout.mount(nav);
@@ -733,6 +738,14 @@
     return link;
   }
 
+  function mountThreadsLink(nav) {
+    if (!nav || config.kind === "threadsIndex") return;
+    const link = make("a", "topbar__link topbar__link--threads", nav);
+    link.href = `${config.base || ""}threads/`;
+    text(link, T.threadsTitle);
+    return link;
+  }
+
   /**
    * The day's deep-dive analyses, as folded link cards.
    *
@@ -830,12 +843,13 @@
     body.appendChild(section);
   }
 
-  function renderFacebook(parent) {
+  /** Facebook and Threads share one card renderer; `source` is also the payload key. */
+  function renderFacebook(parent, source, title) {
     if (!NV.facebook) return;
-    const list = payload.facebook || [];
+    const list = payload[source] || [];
     if (!list.length) return;
-    const body = makePanel(parent, "day-facebook", `${T.facebookTitle} (${list.length})`);
-    const section = NV.facebook.section(list);
+    const body = makePanel(parent, `day-${source}`, `${title} (${list.length})`);
+    const section = NV.facebook.section(list, source);
     if (!section) return;
     const heading = section.querySelector(".fposts__title");
     if (heading) section.removeChild(heading);
@@ -896,12 +910,12 @@
     }
   }
 
-  function renderFacebookIndex() {
+  function renderFacebookIndex(source) {
     const app = $("#app");
     text(app, "");
     app.className = "app app--flist";
     renderSimpleTopbar(app);
-    if (NV.facebook) NV.facebook.renderIndex(app, payload, config);
+    if (NV.facebook) NV.facebook.renderIndex(app, payload, source);
   }
 
   function renderQualityPage() {
@@ -1016,6 +1030,7 @@
       { n: (payload.videos || []).length, label: T.overviewVideo },
       { n: (payload.indie || []).length, label: T.overviewIndie },
       { n: (payload.facebook || []).length, label: T.overviewFacebook },
+      { n: (payload.threads || []).length, label: T.overviewThreads },
     ].filter((entry) => entry.n > 0);
     if (!counts.length) return;
     const line = make("p", "sources-overview", parent);
@@ -1884,6 +1899,14 @@
       const count = make("span", "homenav__count", facebook);
       text(count, ` (${facebookTotal})`);
     }
+    const threads = make("a", "homenav__link", nav);
+    threads.href = `${config.base || ""}threads/`;
+    text(threads, T.threadsTitle);
+    const threadsTotal = Number(config.threadsTotal);
+    if (threadsTotal > 0) {
+      const count = make("span", "homenav__count", threads);
+      text(count, ` (${threadsTotal})`);
+    }
     const videos = make("a", "homenav__link", nav);
     videos.href = `${config.base || ""}videos/`;
     text(videos, T.videoLibrary);
@@ -2025,6 +2048,7 @@
     mountSubstackLink(nav);
     mountIndieLink(nav);
     mountFacebookLink(nav);
+    mountThreadsLink(nav);
     mountVideoLibraryLink(nav);
     if (NV.layout) NV.layout.mount(nav);
     const theme = make("button", "topbar__btn", nav);
