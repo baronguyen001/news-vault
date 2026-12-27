@@ -36,7 +36,8 @@
     curated: "Phân tích",
     essay: "Substack",
     indie: "Indie Hacker",
-    facebook: "Facebook"
+    facebook: "Facebook",
+    threads: "Threads"
   };
 
   function make(tag, cls, parent) {
@@ -62,6 +63,7 @@
     if (item.k === "e") return T.essay;
     if (item.k === "i") return T.indie;
     if (item.k === "f") return T.facebook;
+    if (item.k === "t") return T.threads;
     return T.article;
   }
 
@@ -72,6 +74,7 @@
     if (item.k === "x") return `${base}d/${item.d}/#x-${item.i}`;
     if (item.k === "i") return `${base}d/${item.d}/#i-${item.i}`;
     if (item.k === "f") return `${base}d/${item.d}/#f-${item.i}`;
+    if (item.k === "t") return `${base}d/${item.d}/#t-${item.i}`;
     return `${base}d/${item.d}/#a-${item.i}`;
   }
 
@@ -229,7 +232,8 @@
           c: T.curated,
           e: T.essay,
           i: T.indie,
-          f: T.facebook
+          f: T.facebook,
+          t: T.threads
         })
       );
       group(T.topic, "tp", choices("tp"));
