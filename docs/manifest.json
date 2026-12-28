@@ -1430,43 +1430,43 @@
     {
       "d": "2026-12-28",
       "months": "2026-12",
-      "n": 110
+      "n": 117
     }
   ],
   "entities": [
     {
       "label": "AI",
-      "n": 6485,
+      "n": 6489,
       "slug": "ai"
     },
     {
       "label": "đầu tư",
-      "n": 1132,
+      "n": 1134,
       "slug": "dau-tu"
     },
     {
       "label": "luật",
-      "n": 991,
+      "n": 993,
       "slug": "luat"
     },
     {
       "label": "doanh nghiệp",
-      "n": 868,
+      "n": 869,
       "slug": "doanh-nghiep"
     },
     {
       "label": "dữ liệu",
-      "n": 799,
+      "n": 800,
       "slug": "du-lieu"
     },
     {
       "label": "chính phủ",
-      "n": 735,
+      "n": 737,
       "slug": "chinh-phu"
     },
     {
       "label": "công nghệ",
-      "n": 731,
+      "n": 733,
       "slug": "cong-nghe"
     },
     {
@@ -1496,7 +1496,7 @@
     },
     {
       "label": "xuất khẩu",
-      "n": 474,
+      "n": 475,
       "slug": "xuat-khau"
     },
     {
@@ -3632,7 +3632,14 @@
     13608,
     13609,
     13614,
-    13606
+    13606,
+    13708,
+    13712,
+    13706,
+    13710,
+    13711,
+    13709,
+    13707
   ],
   "salt": "50dXbU+UEP6nLFPfl4/GpQ==",
   "site": "Kho tin",
