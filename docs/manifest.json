@@ -1425,108 +1425,113 @@
     {
       "d": "2026-12-27",
       "months": "2026-12",
-      "n": 189
+      "n": 207
+    },
+    {
+      "d": "2026-12-28",
+      "months": "2026-12",
+      "n": 110
     }
   ],
   "entities": [
     {
       "label": "AI",
-      "n": 6441,
+      "n": 6485,
       "slug": "ai"
     },
     {
       "label": "đầu tư",
-      "n": 1129,
+      "n": 1132,
       "slug": "dau-tu"
     },
     {
       "label": "luật",
-      "n": 986,
+      "n": 991,
       "slug": "luat"
     },
     {
       "label": "doanh nghiệp",
-      "n": 862,
+      "n": 868,
       "slug": "doanh-nghiep"
     },
     {
       "label": "dữ liệu",
-      "n": 798,
+      "n": 799,
       "slug": "du-lieu"
     },
     {
       "label": "chính phủ",
-      "n": 731,
+      "n": 735,
       "slug": "chinh-phu"
     },
     {
       "label": "công nghệ",
-      "n": 730,
+      "n": 731,
       "slug": "cong-nghe"
     },
     {
       "label": "chip",
-      "n": 717,
+      "n": 729,
       "slug": "chip"
     },
     {
       "label": "thuế",
-      "n": 600,
+      "n": 605,
       "slug": "thue"
     },
     {
       "label": "quốc hội",
-      "n": 582,
+      "n": 586,
       "slug": "quoc-hoi"
     },
     {
       "label": "ngân hàng",
-      "n": 533,
+      "n": 541,
       "slug": "ngan-hang"
     },
     {
       "label": "đảng",
-      "n": 484,
+      "n": 486,
       "slug": "dang"
     },
     {
       "label": "xuất khẩu",
-      "n": 469,
+      "n": 474,
       "slug": "xuat-khau"
     },
     {
       "label": "lãi suất",
-      "n": 430,
+      "n": 432,
       "slug": "lai-suat"
     },
     {
       "label": "chính sách",
-      "n": 415,
+      "n": 416,
       "slug": "chinh-sach"
     },
     {
       "label": "chiến tranh",
-      "n": 378,
+      "n": 380,
       "slug": "chien-tranh"
     },
     {
       "label": "trung ương",
-      "n": 336,
+      "n": 338,
       "slug": "trung-uong"
     },
     {
       "label": "lạm phát",
-      "n": 333,
+      "n": 336,
       "slug": "lam-phat"
     },
     {
       "label": "năng lượng",
-      "n": 333,
+      "n": 335,
       "slug": "nang-luong"
     },
     {
       "label": "trí tuệ nhân tạo",
-      "n": 302,
+      "n": 303,
       "slug": "tri-tue-nhan-tao"
     },
     {
@@ -1536,12 +1541,12 @@
     },
     {
       "label": "nghị quyết",
-      "n": 244,
+      "n": 247,
       "slug": "nghi-quyet"
     },
     {
       "label": "nhập khẩu",
-      "n": 196,
+      "n": 197,
       "slug": "nhap-khau"
     },
     {
@@ -1551,12 +1556,12 @@
     },
     {
       "label": "chứng khoán",
-      "n": 188,
+      "n": 190,
       "slug": "chung-khoan"
     },
     {
       "label": "nghị định",
-      "n": 184,
+      "n": 185,
       "slug": "nghi-dinh"
     },
     {
@@ -1566,7 +1571,7 @@
     },
     {
       "label": "bán dẫn",
-      "n": 163,
+      "n": 164,
       "slug": "ban-dan"
     },
     {
@@ -1576,12 +1581,12 @@
     },
     {
       "label": "bảo hiểm",
-      "n": 107,
+      "n": 109,
       "slug": "bao-hiem"
     },
     {
       "label": "startup",
-      "n": 103,
+      "n": 104,
       "slug": "startup"
     },
     {
@@ -1591,22 +1596,22 @@
     },
     {
       "label": "hành chính",
-      "n": 95,
+      "n": 96,
       "slug": "hanh-chinh"
     },
     {
       "label": "bộ chính trị",
-      "n": 75,
+      "n": 77,
       "slug": "bo-chinh-tri"
     },
     {
       "label": "bất động sản",
-      "n": 73,
+      "n": 74,
       "slug": "bat-dong-san"
     },
     {
       "label": "thông tư",
-      "n": 53,
+      "n": 54,
       "slug": "thong-tu"
     },
     {
@@ -1646,7 +1651,7 @@
     },
     {
       "label": "chỉ thị",
-      "n": 21,
+      "n": 23,
       "slug": "chi-thi"
     },
     {
@@ -1870,7 +1875,7 @@
       "slug": "xay-dung-dang"
     }
   ],
-  "generated_at": "2026-12-27T23:59:59+07:00",
+  "generated_at": "2026-12-28T23:59:59+07:00",
   "kdf_iterations": 250000,
   "months": [
     "2025-08",
@@ -3632,6 +3637,27 @@
   "salt": "50dXbU+UEP6nLFPfl4/GpQ==",
   "site": "Kho tin",
   "substack": [
+    "3115",
+    "3106",
+    "3105",
+    "3109",
+    "3108",
+    "3120",
+    "3110",
+    "3114",
+    "3112",
+    "3102",
+    "3099",
+    "3121",
+    "3119",
+    "3098",
+    "3103",
+    "3100",
+    "3113",
+    "3117",
+    "3116",
+    "3111",
+    "3104",
     "3097",
     "3095",
     "3083",
@@ -6714,6 +6740,11 @@
       "e": "2026-12-27",
       "s": "2026-12-21",
       "w": "2026-W52"
+    },
+    {
+      "e": "2027-01-03",
+      "s": "2026-12-28",
+      "w": "2026-W53"
     }
   ]
 }
