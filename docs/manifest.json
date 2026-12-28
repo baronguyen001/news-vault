@@ -1430,13 +1430,13 @@
     {
       "d": "2026-12-28",
       "months": "2026-12",
-      "n": 125
+      "n": 133
     }
   ],
   "entities": [
     {
       "label": "AI",
-      "n": 6489,
+      "n": 6490,
       "slug": "ai"
     },
     {
@@ -1456,7 +1456,7 @@
     },
     {
       "label": "dữ liệu",
-      "n": 800,
+      "n": 801,
       "slug": "du-lieu"
     },
     {
@@ -1486,7 +1486,7 @@
     },
     {
       "label": "ngân hàng",
-      "n": 541,
+      "n": 542,
       "slug": "ngan-hang"
     },
     {
@@ -1501,12 +1501,12 @@
     },
     {
       "label": "lãi suất",
-      "n": 432,
+      "n": 433,
       "slug": "lai-suat"
     },
     {
       "label": "chính sách",
-      "n": 416,
+      "n": 417,
       "slug": "chinh-sach"
     },
     {
@@ -1516,7 +1516,7 @@
     },
     {
       "label": "trung ương",
-      "n": 338,
+      "n": 339,
       "slug": "trung-uong"
     },
     {
