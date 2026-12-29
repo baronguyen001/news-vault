@@ -43,6 +43,8 @@ class Article:
     score: int
     image_url: str = ""
     is_teaser: bool = False
+    # Other outlets news-hunter folded into this article: (source, title, url).
+    also_covered: tuple[tuple[str, str, str], ...] = ()
 
     @property
     def tier(self) -> str:
@@ -159,6 +161,30 @@ def _is_teaser(row: sqlite3.Row) -> bool:
     return bool(row["is_teaser"] or 0) if "is_teaser" in row.keys() else False  # noqa: SIM118
 
 
+def _also_covered(row: sqlite3.Row) -> tuple[tuple[str, str, str], ...]:
+    """Read the outlets merged into this story; a missing column or bad JSON means none.
+
+    The urls end up in an href, so only http(s) survives - same rule as `_image_url`.
+    """
+    raw = row["also_covered"] if "also_covered" in row.keys() else None  # noqa: SIM118
+    if not raw:
+        return ()
+    try:
+        data = json.loads(raw)
+    except (TypeError, ValueError):
+        return ()
+    if not isinstance(data, list):
+        return ()
+    out: list[tuple[str, str, str]] = []
+    for entry in data:
+        if not isinstance(entry, dict):
+            continue
+        source, title, url = (str(entry.get(key) or "").strip() for key in ("source", "title", "url"))
+        if source and url.startswith(("http://", "https://")):
+            out.append((source, title or url, url))
+    return tuple(out)
+
+
 def article_from_row(row: sqlite3.Row) -> Article:
     """Build an Article from a raw database row, applying every normalisation above."""
     title_vi_raw = row["title_vi"] or ""
@@ -194,4 +220,5 @@ def article_from_row(row: sqlite3.Row) -> Article:
         score=score,
         image_url=_image_url(row),
         is_teaser=_is_teaser(row),
+        also_covered=_also_covered(row),
     )

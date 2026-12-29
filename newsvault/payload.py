@@ -136,6 +136,10 @@ def compact_article(
         "img": article.image_url,
         "ents": article_entities,
     }
+    # Only when present: an always-there key would change the payload of every past day and
+    # rewrite the whole archive for nothing.
+    if article.also_covered:
+        data["cov"] = [{"s": s, "t": t, "u": u} for s, t, u in article.also_covered]
     if with_day:
         data["d"] = article.day or ""
 
