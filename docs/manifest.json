@@ -1435,18 +1435,18 @@
     {
       "d": "2026-12-29",
       "months": "2026-12",
-      "n": 65
+      "n": 76
     }
   ],
   "entities": [
     {
       "label": "AI",
-      "n": 6514,
+      "n": 6522,
       "slug": "ai"
     },
     {
       "label": "đầu tư",
-      "n": 1141,
+      "n": 1142,
       "slug": "dau-tu"
     },
     {
@@ -1456,12 +1456,12 @@
     },
     {
       "label": "doanh nghiệp",
-      "n": 872,
+      "n": 875,
       "slug": "doanh-nghiep"
     },
     {
       "label": "dữ liệu",
-      "n": 802,
+      "n": 806,
       "slug": "du-lieu"
     },
     {
@@ -1471,12 +1471,12 @@
     },
     {
       "label": "chip",
-      "n": 736,
+      "n": 737,
       "slug": "chip"
     },
     {
       "label": "công nghệ",
-      "n": 736,
+      "n": 737,
       "slug": "cong-nghe"
     },
     {
@@ -1486,17 +1486,17 @@
     },
     {
       "label": "quốc hội",
-      "n": 588,
+      "n": 589,
       "slug": "quoc-hoi"
     },
     {
       "label": "ngân hàng",
-      "n": 543,
+      "n": 544,
       "slug": "ngan-hang"
     },
     {
       "label": "đảng",
-      "n": 488,
+      "n": 489,
       "slug": "dang"
     },
     {
@@ -1506,12 +1506,12 @@
     },
     {
       "label": "lãi suất",
-      "n": 433,
+      "n": 434,
       "slug": "lai-suat"
     },
     {
       "label": "chính sách",
-      "n": 417,
+      "n": 419,
       "slug": "chinh-sach"
     },
     {
@@ -1526,7 +1526,7 @@
     },
     {
       "label": "lạm phát",
-      "n": 337,
+      "n": 339,
       "slug": "lam-phat"
     },
     {
@@ -1611,7 +1611,7 @@
     },
     {
       "label": "bất động sản",
-      "n": 74,
+      "n": 75,
       "slug": "bat-dong-san"
     },
     {
@@ -3644,7 +3644,18 @@
     13710,
     13711,
     13709,
-    13707
+    13707,
+    13767,
+    13771,
+    13777,
+    13773,
+    13772,
+    13770,
+    13775,
+    13768,
+    13774,
+    13776,
+    13769
   ],
   "salt": "50dXbU+UEP6nLFPfl4/GpQ==",
   "site": "Kho tin",
