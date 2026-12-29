@@ -1384,9 +1384,8 @@
     renderTags(body, a);
     if (hasAnalysis(a)) body.appendChild(renderAnalysisBlocks(a, parsed));
     const ci = clusterInfo[a.i];
-    if (ci && ci.isLead && ci.cluster.members.length > 1) {
-      body.appendChild(renderCluster(ci.cluster));
-    }
+    const others = coverageOf(a, ci);
+    if (others.length) body.appendChild(renderCluster(others));
     body.appendChild(renderCardActions(a));
 
     // Saving is the one action worth doing straight off a headline, so it stays out of
@@ -1463,9 +1462,10 @@
       text(an, T.analysisTitle);
     }
     const ci = clusterInfo[a.i];
-    if (ci && ci.isLead && ci.cluster.members.length > 1) {
+    const outlets = new Set([a.s, ...coverageOf(a, ci).map((m) => m.s)]);
+    if (outlets.size > 1) {
       const src = make("span", "badge badge--sources", header);
-      text(src, T.sourcesN(ci.cluster.members.length));
+      text(src, T.sourcesN(outlets.size));
     }
     return header;
   }
@@ -1568,15 +1568,29 @@
     return details;
   }
 
-  function renderCluster(cluster) {
+  /** Every other article telling this story: the cluster built here, plus the outlets
+   * news-hunter had already folded into each member (`cov`) before the vault saw them. */
+  function coverageOf(a, ci) {
+    const lead = ci && ci.isLead;
+    const members = lead ? ci.cluster.members.map((idx) => payload.articles[idx]).filter(Boolean) : [a];
+    const seen = new Set([a.u]);
+    const out = [];
+    const add = (m) => {
+      if (seen.has(m.u)) return;
+      seen.add(m.u);
+      out.push(m);
+    };
+    for (const m of members) add(m);
+    for (const m of members) for (const c of m.cov || []) add(c);
+    return out;
+  }
+
+  function renderCluster(others) {
     const details = make("details", "cluster cluster__more");
     const summary = make("summary", "cluster__title", details);
     text(summary, T.clusterMore);
     const list = make("ul", "cluster__list", details);
-    for (const idx of cluster.members) {
-      if (idx === cluster.lead) continue;
-      const m = payload.articles[idx];
-      if (!m) continue;
+    for (const m of others) {
       const li = make("li", "cluster__item", list);
       const link = make("a", "cluster__link", li);
       link.href = m.u;
