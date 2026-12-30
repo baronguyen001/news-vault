@@ -1440,13 +1440,13 @@
     {
       "d": "2026-12-30",
       "months": "2026-12",
-      "n": 88
+      "n": 94
     }
   ],
   "entities": [
     {
       "label": "AI",
-      "n": 6553,
+      "n": 6554,
       "slug": "ai"
     },
     {
@@ -1456,7 +1456,7 @@
     },
     {
       "label": "luật",
-      "n": 1007,
+      "n": 1009,
       "slug": "luat"
     },
     {
@@ -1471,7 +1471,7 @@
     },
     {
       "label": "chính phủ",
-      "n": 748,
+      "n": 749,
       "slug": "chinh-phu"
     },
     {
@@ -1486,7 +1486,7 @@
     },
     {
       "label": "thuế",
-      "n": 612,
+      "n": 613,
       "slug": "thue"
     },
     {
@@ -1516,7 +1516,7 @@
     },
     {
       "label": "chính sách",
-      "n": 420,
+      "n": 421,
       "slug": "chinh-sach"
     },
     {
@@ -1531,12 +1531,12 @@
     },
     {
       "label": "lạm phát",
-      "n": 339,
+      "n": 340,
       "slug": "lam-phat"
     },
     {
       "label": "năng lượng",
-      "n": 338,
+      "n": 339,
       "slug": "nang-luong"
     },
     {
@@ -1561,7 +1561,7 @@
     },
     {
       "label": "trừng phạt",
-      "n": 194,
+      "n": 195,
       "slug": "trung-phat"
     },
     {
@@ -1600,14 +1600,14 @@
       "slug": "startup"
     },
     {
+      "label": "hành chính",
+      "n": 99,
+      "slug": "hanh-chinh"
+    },
+    {
       "label": "cải cách",
       "n": 98,
       "slug": "cai-cach"
-    },
-    {
-      "label": "hành chính",
-      "n": 98,
-      "slug": "hanh-chinh"
     },
     {
       "label": "bộ chính trị",
@@ -3660,7 +3660,13 @@
     13768,
     13774,
     13776,
-    13769
+    13769,
+    13849,
+    13853,
+    13852,
+    13851,
+    13850,
+    13848
   ],
   "salt": "50dXbU+UEP6nLFPfl4/GpQ==",
   "site": "Kho tin",
