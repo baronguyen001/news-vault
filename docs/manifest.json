@@ -1445,13 +1445,13 @@
     {
       "d": "2026-12-31",
       "months": "2026-12",
-      "n": 109
+      "n": 117
     }
   ],
   "entities": [
     {
       "label": "AI",
-      "n": 6590,
+      "n": 6594,
       "slug": "ai"
     },
     {
@@ -1461,7 +1461,7 @@
     },
     {
       "label": "luật",
-      "n": 1018,
+      "n": 1021,
       "slug": "luat"
     },
     {
@@ -1471,22 +1471,22 @@
     },
     {
       "label": "dữ liệu",
-      "n": 810,
+      "n": 812,
       "slug": "du-lieu"
     },
     {
       "label": "chính phủ",
-      "n": 753,
+      "n": 754,
       "slug": "chinh-phu"
     },
     {
       "label": "chip",
-      "n": 749,
+      "n": 750,
       "slug": "chip"
     },
     {
       "label": "công nghệ",
-      "n": 744,
+      "n": 745,
       "slug": "cong-nghe"
     },
     {
@@ -1496,12 +1496,12 @@
     },
     {
       "label": "quốc hội",
-      "n": 593,
+      "n": 594,
       "slug": "quoc-hoi"
     },
     {
       "label": "ngân hàng",
-      "n": 548,
+      "n": 549,
       "slug": "ngan-hang"
     },
     {
@@ -1526,12 +1526,12 @@
     },
     {
       "label": "chiến tranh",
-      "n": 381,
+      "n": 382,
       "slug": "chien-tranh"
     },
     {
       "label": "trung ương",
-      "n": 346,
+      "n": 347,
       "slug": "trung-uong"
     },
     {
@@ -1541,7 +1541,7 @@
     },
     {
       "label": "năng lượng",
-      "n": 339,
+      "n": 340,
       "slug": "nang-luong"
     },
     {
@@ -1596,7 +1596,7 @@
     },
     {
       "label": "bảo hiểm",
-      "n": 111,
+      "n": 112,
       "slug": "bao-hiem"
     },
     {
@@ -3671,7 +3671,15 @@
     13852,
     13851,
     13850,
-    13848
+    13848,
+    13944,
+    13942,
+    13941,
+    13940,
+    13945,
+    13947,
+    13943,
+    13946
   ],
   "salt": "50dXbU+UEP6nLFPfl4/GpQ==",
   "site": "Kho tin",
