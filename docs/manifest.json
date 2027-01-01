@@ -1440,93 +1440,98 @@
     {
       "d": "2026-12-30",
       "months": "2026-12",
-      "n": 185
+      "n": 188
     },
     {
       "d": "2026-12-31",
       "months": "2026-12",
-      "n": 181
+      "n": 197
+    },
+    {
+      "d": "2027-01-01",
+      "months": "2027-01",
+      "n": 88
     }
   ],
   "entities": [
     {
       "label": "AI",
-      "n": 6594,
+      "n": 6632,
       "slug": "ai"
     },
     {
       "label": "đầu tư",
-      "n": 1149,
+      "n": 1155,
       "slug": "dau-tu"
     },
     {
       "label": "luật",
-      "n": 1021,
+      "n": 1025,
       "slug": "luat"
     },
     {
       "label": "doanh nghiệp",
-      "n": 886,
+      "n": 889,
       "slug": "doanh-nghiep"
     },
     {
       "label": "dữ liệu",
-      "n": 812,
+      "n": 813,
       "slug": "du-lieu"
     },
     {
       "label": "chính phủ",
-      "n": 754,
+      "n": 756,
       "slug": "chinh-phu"
     },
     {
       "label": "chip",
-      "n": 750,
+      "n": 755,
       "slug": "chip"
     },
     {
       "label": "công nghệ",
-      "n": 746,
+      "n": 750,
       "slug": "cong-nghe"
     },
     {
       "label": "thuế",
-      "n": 621,
+      "n": 624,
       "slug": "thue"
     },
     {
       "label": "quốc hội",
-      "n": 594,
+      "n": 595,
       "slug": "quoc-hoi"
     },
     {
       "label": "ngân hàng",
-      "n": 549,
+      "n": 553,
       "slug": "ngan-hang"
     },
     {
       "label": "đảng",
-      "n": 492,
+      "n": 495,
       "slug": "dang"
     },
     {
       "label": "xuất khẩu",
-      "n": 486,
+      "n": 489,
       "slug": "xuat-khau"
     },
     {
       "label": "lãi suất",
-      "n": 436,
+      "n": 438,
       "slug": "lai-suat"
     },
     {
       "label": "chính sách",
-      "n": 423,
+      "n": 425,
       "slug": "chinh-sach"
     },
     {
       "label": "chiến tranh",
-      "n": 382,
+      "n": 383,
       "slug": "chien-tranh"
     },
     {
@@ -1536,32 +1541,32 @@
     },
     {
       "label": "lạm phát",
-      "n": 341,
+      "n": 342,
       "slug": "lam-phat"
     },
     {
       "label": "năng lượng",
-      "n": 340,
+      "n": 342,
       "slug": "nang-luong"
     },
     {
       "label": "trí tuệ nhân tạo",
-      "n": 305,
+      "n": 308,
       "slug": "tri-tue-nhan-tao"
     },
     {
       "label": "xung đột",
-      "n": 284,
+      "n": 285,
       "slug": "xung-dot"
     },
     {
       "label": "nghị quyết",
-      "n": 252,
+      "n": 253,
       "slug": "nghi-quyet"
     },
     {
       "label": "nhập khẩu",
-      "n": 201,
+      "n": 203,
       "slug": "nhap-khau"
     },
     {
@@ -1571,12 +1576,12 @@
     },
     {
       "label": "trừng phạt",
-      "n": 195,
+      "n": 196,
       "slug": "trung-phat"
     },
     {
       "label": "nghị định",
-      "n": 193,
+      "n": 195,
       "slug": "nghi-dinh"
     },
     {
@@ -1586,7 +1591,7 @@
     },
     {
       "label": "bán dẫn",
-      "n": 165,
+      "n": 168,
       "slug": "ban-dan"
     },
     {
@@ -1596,7 +1601,7 @@
     },
     {
       "label": "bảo hiểm",
-      "n": 112,
+      "n": 113,
       "slug": "bao-hiem"
     },
     {
@@ -1616,17 +1621,17 @@
     },
     {
       "label": "bộ chính trị",
-      "n": 79,
+      "n": 80,
       "slug": "bo-chinh-tri"
     },
     {
       "label": "bất động sản",
-      "n": 75,
+      "n": 76,
       "slug": "bat-dong-san"
     },
     {
       "label": "thông tư",
-      "n": 59,
+      "n": 60,
       "slug": "thong-tu"
     },
     {
@@ -1890,7 +1895,7 @@
       "slug": "xay-dung-dang"
     }
   ],
-  "generated_at": "2026-12-31T23:59:59+07:00",
+  "generated_at": "2027-01-01T23:59:59+07:00",
   "kdf_iterations": 250000,
   "months": [
     "2025-08",
@@ -1906,7 +1911,8 @@
     "2026-09",
     "2026-10",
     "2026-11",
-    "2026-12"
+    "2026-12",
+    "2027-01"
   ],
   "reports": [
     784,
@@ -3684,16 +3690,34 @@
   "salt": "50dXbU+UEP6nLFPfl4/GpQ==",
   "site": "Kho tin",
   "substack": [
+    "3204",
+    "3198",
+    "3209",
+    "3196",
+    "3190",
+    "3210",
+    "3206",
+    "3191",
+    "3194",
+    "3208",
+    "3202",
+    "3205",
+    "3201",
+    "3199",
+    "3200",
     "3178",
     "3174",
     "3175",
     "3176",
     "3189",
+    "3193",
     "3181",
     "3177",
     "3182",
     "3187",
     "3173",
+    "3203",
+    "3207",
     "3172",
     "3180",
     "3186",
