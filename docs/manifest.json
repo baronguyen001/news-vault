@@ -1455,13 +1455,13 @@
     {
       "d": "2027-01-02",
       "months": "2027-01",
-      "n": 105
+      "n": 109
     }
   ],
   "entities": [
     {
       "label": "AI",
-      "n": 6664,
+      "n": 6665,
       "slug": "ai"
     },
     {
@@ -1476,7 +1476,7 @@
     },
     {
       "label": "doanh nghiệp",
-      "n": 891,
+      "n": 892,
       "slug": "doanh-nghiep"
     },
     {
@@ -1511,7 +1511,7 @@
     },
     {
       "label": "ngân hàng",
-      "n": 556,
+      "n": 557,
       "slug": "ngan-hang"
     },
     {
@@ -1526,12 +1526,12 @@
     },
     {
       "label": "lãi suất",
-      "n": 438,
+      "n": 439,
       "slug": "lai-suat"
     },
     {
       "label": "chính sách",
-      "n": 430,
+      "n": 429,
       "slug": "chinh-sach"
     },
     {
