@@ -1450,68 +1450,73 @@
     {
       "d": "2027-01-01",
       "months": "2027-01",
-      "n": 160
+      "n": 178
+    },
+    {
+      "d": "2027-01-02",
+      "months": "2027-01",
+      "n": 97
     }
   ],
   "entities": [
     {
       "label": "AI",
-      "n": 6635,
+      "n": 6660,
       "slug": "ai"
     },
     {
       "label": "đầu tư",
-      "n": 1155,
+      "n": 1158,
       "slug": "dau-tu"
     },
     {
       "label": "luật",
-      "n": 1025,
+      "n": 1029,
       "slug": "luat"
     },
     {
       "label": "doanh nghiệp",
-      "n": 889,
+      "n": 891,
       "slug": "doanh-nghiep"
     },
     {
       "label": "dữ liệu",
-      "n": 814,
+      "n": 818,
       "slug": "du-lieu"
     },
     {
       "label": "chính phủ",
-      "n": 756,
+      "n": 758,
       "slug": "chinh-phu"
     },
     {
       "label": "chip",
-      "n": 755,
+      "n": 758,
       "slug": "chip"
     },
     {
       "label": "công nghệ",
-      "n": 750,
+      "n": 754,
       "slug": "cong-nghe"
     },
     {
       "label": "thuế",
-      "n": 624,
+      "n": 626,
       "slug": "thue"
     },
     {
       "label": "quốc hội",
-      "n": 595,
+      "n": 597,
       "slug": "quoc-hoi"
     },
     {
       "label": "ngân hàng",
-      "n": 553,
+      "n": 555,
       "slug": "ngan-hang"
     },
     {
       "label": "đảng",
-      "n": 495,
+      "n": 499,
       "slug": "dang"
     },
     {
@@ -1526,7 +1531,7 @@
     },
     {
       "label": "chính sách",
-      "n": 425,
+      "n": 429,
       "slug": "chinh-sach"
     },
     {
@@ -1541,7 +1546,7 @@
     },
     {
       "label": "lạm phát",
-      "n": 342,
+      "n": 343,
       "slug": "lam-phat"
     },
     {
@@ -1551,7 +1556,7 @@
     },
     {
       "label": "trí tuệ nhân tạo",
-      "n": 308,
+      "n": 310,
       "slug": "tri-tue-nhan-tao"
     },
     {
@@ -1566,8 +1571,13 @@
     },
     {
       "label": "nhập khẩu",
-      "n": 203,
+      "n": 205,
       "slug": "nhap-khau"
+    },
+    {
+      "label": "nghị định",
+      "n": 200,
+      "slug": "nghi-dinh"
     },
     {
       "label": "chứng khoán",
@@ -1580,18 +1590,13 @@
       "slug": "trung-phat"
     },
     {
-      "label": "nghị định",
-      "n": 195,
-      "slug": "nghi-dinh"
-    },
-    {
       "label": "pháp lý",
       "n": 174,
       "slug": "phap-ly"
     },
     {
       "label": "bán dẫn",
-      "n": 168,
+      "n": 169,
       "slug": "ban-dan"
     },
     {
@@ -1616,12 +1621,12 @@
     },
     {
       "label": "cải cách",
-      "n": 98,
+      "n": 99,
       "slug": "cai-cach"
     },
     {
       "label": "bộ chính trị",
-      "n": 80,
+      "n": 81,
       "slug": "bo-chinh-tri"
     },
     {
@@ -1631,7 +1636,7 @@
     },
     {
       "label": "thông tư",
-      "n": 60,
+      "n": 61,
       "slug": "thong-tu"
     },
     {
@@ -1656,7 +1661,7 @@
     },
     {
       "label": "kinh tế vĩ mô",
-      "n": 29,
+      "n": 30,
       "slug": "kinh-te-vi-mo"
     },
     {
@@ -1665,14 +1670,14 @@
       "slug": "chuyen-doi-so"
     },
     {
+      "label": "chỉ thị",
+      "n": 24,
+      "slug": "chi-thi"
+    },
+    {
       "label": "điện toán đám mây",
       "n": 24,
       "slug": "dien-toan-dam-may"
-    },
-    {
-      "label": "chỉ thị",
-      "n": 23,
-      "slug": "chi-thi"
     },
     {
       "label": "Địa chính trị",
@@ -1895,7 +1900,7 @@
       "slug": "xay-dung-dang"
     }
   ],
-  "generated_at": "2027-01-01T23:59:59+07:00",
+  "generated_at": "2027-01-02T23:59:59+07:00",
   "kdf_iterations": 250000,
   "months": [
     "2025-08",
@@ -3696,6 +3701,18 @@
   "salt": "50dXbU+UEP6nLFPfl4/GpQ==",
   "site": "Kho tin",
   "substack": [
+    "3223",
+    "3214",
+    "3219",
+    "3224",
+    "3212",
+    "3217",
+    "3221",
+    "3211",
+    "3222",
+    "3218",
+    "3216",
+    "3215",
     "3204",
     "3198",
     "3209",
